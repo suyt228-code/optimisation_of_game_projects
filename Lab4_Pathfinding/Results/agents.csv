@@ -1,0 +1,9 @@
+agents,variant,total_ms,cache_hits,cache_misses
+10,AStar_no_cache,30.7316,0,10
+10,AStar_path_cache,36.7404,0,10
+50,AStar_no_cache,176.4110,0,50
+50,AStar_path_cache,65.0744,34,16
+100,AStar_no_cache,292.3874,0,100
+100,AStar_path_cache,44.6247,84,16
+500,AStar_no_cache,1615.2282,0,500
+500,AStar_path_cache,49.5086,484,16

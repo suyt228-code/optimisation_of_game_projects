@@ -1,0 +1,27 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.slnx
+*.log
+
+# Profiler / Memory Profiler captures are 100-240 MB each (over GitHub's 100 MB limit); regenerate with LabRunner
+*.raw
+*.snap
+
+# Large generated test assets; LabRunner.Run recreates them (with their import settings) on the first run
+Lab2_Architecture/Assets/Resources/Sprites/
+Lab2_Architecture/Assets/Resources/Sprites.meta
+Lab5_Memory/Assets/Resources/Zones/
+Lab5_Memory/Assets/Resources/Zones.meta
+Lab5_Memory/Assets/Resources/Compression/
+Lab5_Memory/Assets/Resources/Compression.meta
+
+# Word lock files
+~$*.docx

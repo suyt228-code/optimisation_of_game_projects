@@ -1,0 +1,12 @@
+label=bad
+avg_ms=235.981
+avg_fps=4.2
+p95_ms=299.557
+max_ms=366.020
+gc_bytes_per_frame=210466
+draw_calls=3482
+batches=0
+setpass=815
+triangles=1240936
+gc_collections_total=113
+total_memory_mb=380.0

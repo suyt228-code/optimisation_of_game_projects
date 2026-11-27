@@ -1,0 +1,12 @@
+label=good
+avg_ms=107.007
+avg_fps=9.3
+p95_ms=149.157
+max_ms=259.859
+gc_bytes_per_frame=652
+draw_calls=425
+batches=0
+setpass=414
+triangles=553576
+gc_collections_total=81
+total_memory_mb=373.8
