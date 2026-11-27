@@ -23,7 +23,7 @@ public class AuthBootstrap : MonoBehaviour
         }
 
         // ✅ Проверяем токен
-        UnityWebRequest request =
+        using UnityWebRequest request =
             UnityWebRequest.Get(ServerConfig.CheckTokenUrl);
 
         request.SetRequestHeader(

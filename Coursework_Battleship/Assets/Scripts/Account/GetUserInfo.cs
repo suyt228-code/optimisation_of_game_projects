@@ -30,7 +30,7 @@ public class GetUserInfo : MonoBehaviour
             yield break;
         }
         // ✅ Проверяем токен
-        UnityWebRequest request =
+        using UnityWebRequest request =
             UnityWebRequest.Get(ServerConfig.UserInfoUrl);
 
         request.SetRequestHeader(

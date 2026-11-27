@@ -40,7 +40,7 @@ public class ChangePassword : MonoBehaviour
         };
         string json = JsonUtility.ToJson(data);
         byte[] bodyRaw = System.Text.Encoding.UTF8.GetBytes(json);
-        var request = new UnityWebRequest(ServerConfig.ChangePasswordUrl, "POST");
+        using var request = new UnityWebRequest(ServerConfig.ChangePasswordUrl, "POST");
         // ✅ Проверяем токен
         request.uploadHandler = new UploadHandlerRaw(bodyRaw);
         request.downloadHandler = new DownloadHandlerBuffer();

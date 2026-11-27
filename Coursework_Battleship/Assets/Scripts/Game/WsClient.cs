@@ -113,7 +113,7 @@ public class GameWsClient : MonoBehaviour
             if (turn.TURN=="WIN"){
                 statusText.text="Ты победил!";
                 ws.Close();
-                StartCoroutine(LoadAfterDelay("Win"));
+                StartCoroutine(LoadAfterDelay("WIn"));
                 return;
             }else{
                 statusText.text="Ты проиграл";

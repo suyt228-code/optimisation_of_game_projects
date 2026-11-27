@@ -58,6 +58,9 @@ public class GameUIController : MonoBehaviour
             return;
         }
 
+        // Bug fix: a shot at an already revealed cell used to be sent to the server and wasted the turn.
+        if (cell.GetState() != GameCellState.Empty) return;
+
         // Запоминаем, куда стреляли
         lastShotCoord = cell.Coord;
 

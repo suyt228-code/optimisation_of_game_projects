@@ -9,7 +9,7 @@ public class RatingService : MonoBehaviour
         System.Action<PlayerRating[]> onSuccess,
         System.Action<string> onError)
     {
-        UnityWebRequest request = UnityWebRequest.Get(ServerConfig.RatingUrl);
+        using UnityWebRequest request = UnityWebRequest.Get(ServerConfig.RatingUrl);
 
         // JWT
         request.SetRequestHeader("Authorization", "Bearer " + jwtToken);

@@ -34,7 +34,7 @@ public class AuthController : MonoBehaviour
 
         string json = JsonUtility.ToJson(data);
 
-        var request = new UnityWebRequest(ServerConfig.RegisterUrl, "POST");
+        using var request = new UnityWebRequest(ServerConfig.RegisterUrl, "POST");
         byte[] bodyRaw = System.Text.Encoding.UTF8.GetBytes(json);
 
         request.uploadHandler = new UploadHandlerRaw(bodyRaw);

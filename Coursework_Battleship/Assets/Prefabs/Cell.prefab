@@ -273,3 +273,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CellView
   x: 0
   y: 0
+  emptyColor: {r: 0.1059, g: 0.2235, b: 0.298, a: 1}
+  shipColor: {r: 0.2235, g: 0.6627, b: 0.7059, a: 1}
