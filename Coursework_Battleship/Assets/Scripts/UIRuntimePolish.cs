@@ -22,6 +22,8 @@ public static partial class UIRuntimePolish
         if (initialized) return;
         initialized = true;
         SceneManager.sceneLoaded += OnSceneLoaded;
+        // Optimisation (coursework, CPU): info-level Debug.Log output is not written in release builds.
+        if (!Debug.isDebugBuild) Debug.unityLogger.filterLogType = LogType.Warning;
     }
 
     static void OnSceneLoaded(Scene scene, LoadSceneMode mode)

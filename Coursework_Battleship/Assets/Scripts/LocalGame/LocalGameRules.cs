@@ -318,9 +318,12 @@ public sealed class BattleshipBot
 
     public BattleshipBot(System.Random random = null) { this.random = random ?? new System.Random(); }
 
+    // Optimisation (coursework, GC): one reusable list instead of a new List per bot shot.
+    readonly List<Vector2Int> candidates = new List<Vector2Int>(LocalBoard.Size * LocalBoard.Size);
+
     public Vector2Int ChooseShot()
     {
-        var candidates = new List<Vector2Int>();
+        candidates.Clear();
         foreach (Vector2Int target in targets)
             if (CanShoot(target)) candidates.Add(target);
         if (candidates.Count == 0)

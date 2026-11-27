@@ -21,10 +21,14 @@ public sealed class BotGameUIController : MonoBehaviour
     [SerializeField, Min(0f)] float botShotDelay = 0.45f;
 
     LocalGameManager match;
+    // Optimisation (coursework, CPU): Button components cached once instead of 2x100 GetComponent calls per refresh.
+    readonly Button[,] playerButtons = new Button[LocalBoard.Size, LocalBoard.Size];
+    readonly Button[,] botButtons = new Button[LocalBoard.Size, LocalBoard.Size];
     Vector2Int[][] playerPlacement;
     bool placementLocked;
     bool resultRecorded;
     Coroutine botTurn;
+    WaitForSecondsRealtime botWait;
 
     void Start()
     {
@@ -40,11 +44,11 @@ public sealed class BotGameUIController : MonoBehaviour
         for (int y = 0; y < LocalBoard.Size; y++)
         {
             GameCellView playerCell = playerField.cells[x, y];
-            Button playerButton = playerCell.GetComponent<Button>();
+            Button playerButton = playerButtons[x, y] = playerCell.GetComponent<Button>();
             if (playerButton != null) playerButton.onClick.AddListener(() => TogglePlayerCell(playerCell));
 
             GameCellView botCell = botField.cells[x, y];
-            Button botButton = botCell.GetComponent<Button>();
+            Button botButton = botButtons[x, y] = botCell.GetComponent<Button>();
             if (botButton != null) botButton.onClick.AddListener(() => FireAtBot(botCell));
         }
 
@@ -119,7 +123,7 @@ public sealed class BotGameUIController : MonoBehaviour
     {
         while (match != null && !match.Finished && !match.PlayerTurn)
         {
-            if (botShotDelay > 0f) yield return new WaitForSecondsRealtime(botShotDelay);
+            if (botShotDelay > 0f) yield return botWait ??= new WaitForSecondsRealtime(botShotDelay);   // cached (GC)
             Vector2Int shot = match.Bot.ChooseShot();
             LocalShotResult result = match.BotShoot(shot);
             playerField.SetCell(shot, result == LocalShotResult.Miss ? GameCellState.Miss : GameCellState.Hit);
@@ -178,10 +182,10 @@ public sealed class BotGameUIController : MonoBehaviour
         for (int x = 0; x < LocalBoard.Size; x++)
         for (int y = 0; y < LocalBoard.Size; y++)
         {
-            Button playerButton = playerField.cells[x, y].GetComponent<Button>();
+            Button playerButton = playerButtons[x, y];
             if (playerButton != null) playerButton.interactable = placing;
             GameCellView target = botField.cells[x, y];
-            Button targetButton = target.GetComponent<Button>();
+            Button targetButton = botButtons[x, y];
             if (targetButton != null)
                 targetButton.interactable = canShoot && target.GetState() == GameCellState.Empty;
         }

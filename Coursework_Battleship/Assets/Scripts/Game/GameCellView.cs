@@ -35,8 +35,14 @@ public class GameCellView : MonoBehaviour
         if (image != null) image.color = emptyColor;
     }
 
+    bool initialized;
+
     public void SetState(GameCellState newState)
     {
+        // Optimisation (coursework, CPU/UI): re-assigning the same colour/text still dirties the Graphic and
+        // forces a canvas rebuild; ResetGrid/RefreshControls call this for all 200 cells.
+        if (initialized && newState == state) return;
+        initialized = true;
         state = newState;
         if (marker != null) marker.text = state == GameCellState.Hit ? "×" : state == GameCellState.Miss ? "•" : "";
 

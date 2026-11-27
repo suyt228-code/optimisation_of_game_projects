@@ -13,10 +13,17 @@ public sealed class LocalizationManager : MonoBehaviour
 {
     sealed class Entry { public string original; public string applied; }
 
+    // Optimisation (coursework, CPU/GC): the old version called FindObjectsByType<TMP_Text>(Include inactive)
+    // every 0.2 s — a scene-wide native search plus a new managed array each time (~1.7 KB in BotGame).
+    // Now the scene is scanned once after it loads; afterwards only the cached texts are checked by
+    // string reference (no allocations, no native search).
     readonly Dictionary<TMP_Text, Entry> entries = new Dictionary<TMP_Text, Entry>();
+    readonly List<TMP_Text> watched = new List<TMP_Text>();      // every text of the current scene
+    readonly List<string> lastSeen = new List<string>();          // last text value seen for watched[i]
     readonly List<TMP_Text> dead = new List<TMP_Text>();
     TMP_Text buttonLabel;
-    float nextScan;
+    float nextCheck;
+    int fullScanFrames;                                           // >0: full scan scheduled in N frames
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     static void Bootstrap()
@@ -27,22 +34,52 @@ public sealed class LocalizationManager : MonoBehaviour
         go.AddComponent<LocalizationManager>();
     }
 
-    void Awake() { BuildLanguageButton(); Loc.LanguageChanged += OnLanguageChanged; }
-    void OnDestroy() { Loc.LanguageChanged -= OnLanguageChanged; }
+    void Awake()
+    {
+        BuildLanguageButton();
+        Loc.LanguageChanged += OnLanguageChanged;
+        UnityEngine.SceneManagement.SceneManager.sceneLoaded += OnSceneLoaded;
+        fullScanFrames = 1;
+    }
+
+    void OnDestroy()
+    {
+        Loc.LanguageChanged -= OnLanguageChanged;
+        UnityEngine.SceneManagement.SceneManager.sceneLoaded -= OnSceneLoaded;
+    }
+
+    // Scan after Start() of the new scene has run (texts created/filled in Start are included).
+    void OnSceneLoaded(UnityEngine.SceneManagement.Scene s, UnityEngine.SceneManagement.LoadSceneMode m) => fullScanFrames = 2;
 
     void Update()
     {
-        if (Time.unscaledTime < nextScan) return;
-        nextScan = Time.unscaledTime + 0.2f;
-        Scan();
+        if (fullScanFrames > 0 && --fullScanFrames == 0) { FullScan(); return; }
+        if (Time.unscaledTime < nextCheck) return;
+        nextCheck = Time.unscaledTime + 0.2f;
+        CheckWatched();
     }
 
-    void Scan()
+    void FullScan()
     {
+        watched.Clear(); lastSeen.Clear();
         foreach (var t in FindObjectsByType<TMP_Text>(FindObjectsInactive.Include, FindObjectsSortMode.None))
         {
             if (t == null || t == buttonLabel) continue;
+            watched.Add(t); lastSeen.Add(null);
+        }
+        CheckWatched();
+        Cleanup();
+    }
+
+    void CheckWatched()
+    {
+        for (int i = 0; i < watched.Count; i++)
+        {
+            TMP_Text t = watched[i];
+            if (t == null) continue;
             string cur = t.text;
+            if (ReferenceEquals(cur, lastSeen[i])) continue;      // unchanged since last check: nothing to do
+            lastSeen[i] = cur;
             if (string.IsNullOrEmpty(cur)) continue;
 
             if (!entries.TryGetValue(t, out var e))
@@ -58,8 +95,8 @@ public sealed class LocalizationManager : MonoBehaviour
                 e.original = cur;
             }
             Apply(t, e);
+            lastSeen[i] = t.text;
         }
-        Cleanup();
     }
 
     void Apply(TMP_Text t, Entry e)

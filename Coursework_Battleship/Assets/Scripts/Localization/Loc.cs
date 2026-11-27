@@ -51,9 +51,21 @@ public static class Loc
     public static string T(string ru) => IsEnglish ? ToEnglish(ru) : ru;
 
     /// <summary>Вернуть английский вариант или исходную строку, если перевода нет.</summary>
+    // Optimisation (coursework, CPU/GC): Norm() runs a Regex and allocates new strings on every call;
+    // results are memoised per input string (UI texts repeat constantly).
+    static readonly Dictionary<string, string> memo = new Dictionary<string, string>();
+
     public static string ToEnglish(string ru)
     {
         if (string.IsNullOrEmpty(ru)) return ru;
+        if (memo.TryGetValue(ru, out var cached)) return cached;
+        string result = Translate(ru);
+        if (memo.Count < 4096) memo[ru] = result;
+        return result;
+    }
+
+    static string Translate(string ru)
+    {
         string key = Norm(ru);
         if (table.TryGetValue(key, out var en)) return en;
         foreach (var (rx, repl) in patterns)
