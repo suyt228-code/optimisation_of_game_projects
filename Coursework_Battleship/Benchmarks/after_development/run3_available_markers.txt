@@ -1,0 +1,2598 @@
+Internal	JobAlloc.Grow
+Internal	MemoryManager.FallbackDeallocation
+Memory	MemoryManager.FallbackAllocation
+Memory	Native.DeallocSlow
+Memory	Native.Dealloc
+Memory	Native.Realloc
+Memory	Native.Alloc
+Memory	LargeAllocation.Free
+Memory	LargeAllocation.Alloc
+Internal	Semaphore.WaitForSignal
+Other	LogStringToConsole
+Render	SpriteRenderer.RenderMultiple
+Render	SpriteRenderer.Render
+Render	SpriteRenderer.PrepareNode
+PlayerLoop	SortingGroup.UpdateSortingGroup
+PlayerLoop	SortingGroup.UpdateRenderer
+PlayerLoop	SortingGroupManager.Update
+PlayerLoop	SortingGroup.SortChildren
+Physics2D	Physics2D.GenerateBoxTilingShape
+Physics2D	Physics2D.GenerateTilingArea
+Physics2D	Physics2D.PrepareTilingSegment
+Render	Sprite.GetSpriteTileVertexAndIndexCount
+Render	Sprite.GetSourceAndDestinationRect
+Render	Sprite.Get9SliceRenderDataJob
+Scripts	MessageHandler ResolveCallbacks
+Loading	Loading Global Managers
+Loading	Loading Manager
+Loading	CollectGameManagers
+Other	FindObjectsOfType
+Loading	GameObject.ActivateAwakeRecursively
+Loading	Component.SetGameObject
+Scripts	GameObject.Deactivate
+Scripts	GameObject.Activate
+Render	SortLights
+Render	AddCustomActiveLocalLights
+Render	AddActiveLocalLights
+Render	AddDirectionalLights
+Render	FindBrightestDirectionalLight
+Render	FindActiveLights
+Render	CullLightFrustumLocal
+Render	OcclusionAndConnectivityCullLight
+Render	FrustumAndOcculusionCullLocalLightsCombine
+Render	FrustumAndOcculusionCullLocalLights
+Render	GPUDrivenProcessor.CollectSpeedTreeWindData
+Render	GPUDrivenProcessor.FillScriptingListFromUnityObjects
+Render	GPUDrivenProcessor.CollectMaterialDataJob
+Render	GPUDrivenProcessor.CollectMeshDataJob
+Render	GPUDrivenProcessor.CollectRendererDataJob
+Render	GPUDrivenProcessor.FilterRenderersByMaterial
+Render	GPUDrivenProcessor.FilterValidMaterials
+Render	GPUDrivenProcessor.FilterRenderersAndCollectMaterials
+Render	GPUDrivenProcessor.CollectLODGroupDataJob
+Render	GPUDrivenProcessor.CollectLODGroupData
+Render	GPUDrivenProcessor.CollectRendererData
+Render	GPUDrivenProcessor.FilterOutInvalidLODGroups
+Render	GPUDrivenProcessor.DispatchSpeedTreeWindData
+Render	GPUDrivenProcessor.DispatchMaterialData
+Render	GPUDrivenProcessor.DispatchLODGroupData
+Render	GPUDrivenProcessor.EnableGPUDrivenRenderingAndDispatchRendererData
+Render	Shadows.PrepareJob
+Render	Shadows.PrepareShadowmap
+Render	Shadows.RenderJobDir
+Render	Shadows.RenderJobSpot
+Render	Shadows.RenderJobPoint
+Render	Shadows.RenderJob
+Render	Shadows.ExtractCasters
+Render	Shadows.GenerateRenderNodeQueue
+Render	Shadows.RenderShadowMap
+Render	Shadows.Sort
+Render	Shadows.CollectShadows
+Render	Recalc Bounds
+Other	RenderSettings.CalculateReflectionFromSkybox
+Other	RenderSettings.CalculateAmbientProbeFromSkybox
+Render	BlendCubemap
+Render	ReflectionProbes.Convolution
+Render	CullSceneDynamicObjectsCombineJob
+Render	CullSceneDynamicObjects
+Render	CullQueryPortalVisibilityCombineJob
+Render	CullQueryPortalVisibilityUmbra
+Render	Flare.GeometryJob
+Render	Flare.Update
+Render	Flare.Render
+Render	FrustumCullReflectionProbesJob
+Render	ReflectionProbeAnchorPositionUpdate
+Render	ReflectionProbeAnchorManagerUpdate
+Render	CollectTreeRenderers
+Render	PrepareSceneCullingParameters
+Render	UpdateODSWorldTexture
+Render	UpdateDepthNormalsTexture
+Render	UpdateDepthTexture
+Render	DrawingMultiCustomPost
+Render	DrawingMultiCustom
+Render	DrawingMultiCustomPre
+Render	Drawing
+Render	Culling
+Render	Camera.RenderToCubemap
+Render	Camera.CustomRender
+Render	Clear
+Other	CompareHashes
+Render	Camera.RenderSkybox
+Render	SamplePerObjectReflectionProbes
+Render	AddReflectionProbes
+Render	AddLocalLights
+Render	CullSendEvents
+Render	FindShadowCastingLights
+Render	FindLocalShadowCastingLights
+Render	FindDirectionalShadowCastingLights
+Render	PrepareSceneNodesCombineJob
+Render	SceneNodesInitJob
+Render	PrepareSceneNodesJob
+Render	PrepareSceneNodesSetUp
+Render	PrepareSceneNodes
+Render	CullSceneObjects
+Render	CullAllVisibleReflectionProbes
+Render	CullAllVisibleLights
+Render	SceneCulling
+Render	Shadows.CullingCallbacks
+Render	Shadows.CombineLocalShadowCasterBoundsAndDestroyJob
+Render	Shadows.CombineLocalShadowCasterCullignIndexListsAndDestroy
+Render	Shadows.CombineDirectionalShadowCasterCullignIndexListsAndDestroy
+Render	Shadows.GenerateCombinedDynamicVisibleList
+Render	Shadows.CullShadowCastersWithoutUmbra
+Render	Shadows.CullShadowCastersDirectionalUmbra
+Render	Shadows.CullDirectionalShadowCasters
+Render	Shadows.CreateUmbraShadowCuller
+Render	Shadows.PrepareUmbraShadowCullerBuffers
+Render	Shadows.CullDirectionalCascades
+Render	Shadows.CullLocalLightShadowCasters
+Render	Shadows.CullShadowCastersLocalDetail
+Render	Shadows.CullShadowCastersLocal
+Render	Shadows.CullShadowCastersDirectionalDetail
+Render	Shadows.CullShadowCastersDirectional
+Render	ReflectionProbes.Update
+Other	CompareHashes
+Render	Projector.Render
+Render	BlendLightProbesJobHalfFloat
+Render	BlendLightProbesJob
+Render	LightProbeProxyVolumeManager.Update
+Render	CullResults.CreateSharedRendererScene
+Render	DestroyCullResults
+Render	BatchRendererGroup.AddReader
+Render	BatchRendererGroup.AcquireWrite
+Render	BatchRendererGroup.IncorporateCacheDelta
+Render	BatchRendererGroup.InvalidateStaleBatches
+Render	BatchRendererGroup.InvalidateMetadata
+Render	BatchRendererGroup.GetCacheDeltaWritable
+Render	BatchRendererGroup.UpdateMetadataCache
+Render	BatchRendererGroup.CreateMissingMetadata
+Render	EndRenderQueueExtraction
+Render	BeginRenderQueueExtraction
+Render	QueuePrepareIntegrateMainThreadObjects
+Render	ExecuteRenderQueueJob
+Render	Camera.Render
+Render	ProbeSetTetrahedralizationBuildBoundingBox
+Render	GetLightProbeInterpolationWeights
+Render	Update Lights
+Render	Graphics.Blit
+Render	Camera.ImageEffects
+Render	Prewarm Shaders
+Render	RenderLoop.CleanupNodeQueue
+Render	RenderLoop.PrepareRenderNodes.AddProjectorNodes
+Render	RenderLoop.PrepareRenderNodes
+Render	ReflectionProbes.RenderProbe
+Render	Halo.GeometryJob
+Render	Halo.Render
+Render	Camera.FindStacks
+Render	CullPerObjectReflectionProbesJob
+Render	CullPerObjectReflectionProbesCombine
+Render	CullPerObjectReflectionProbes
+Render	ComputeNeedsPerObjectLights
+Render	CullPerObjectLightsCombine
+Render	CullPerObjectLights
+Render	CullObjectsWithoutUmbra
+Render	CullDynamicObjectsWithUmbra
+Render	Shadows.CullShadowCastersDetailSpot
+Render	Shadows.CullShadowCastersDetailPoint
+Render	CullingGroupSendEvents
+Render	CullGroupCombineResults
+Render	CullGroupSphereRange
+Render	ScheduleCullingGroups
+Render	GUITexture.Draw
+Render	Camera.AAResolve
+Render	RenderDeferred.ForwardObjectsIntoDepthNormals
+Render	RenderDeferred.ForwardObjectsIntoDepth
+Render	Render.MotionVectors
+Render	Render.TransparentGeometry
+Render	Render.OpaqueGeometry
+Render	Render.Prepare
+Render	CalculateLightProbeSamplingCoordinates
+Render	RenderDeferred.ReflectionsToEmissive
+Render	RenderDeferred.ReflProbeQuad
+Render	RenderDeferred.DefaultReflection
+Render	RenderDeferred.Reflections
+Render	RenderDeferred.CombineDepthNormals
+Render	RenderDeferred.ForwardObjectsToDepth
+Render	RenderDeferred.FinalPass
+Render	RenderDeferred.Light
+Render	RenderDeferred.Lighting
+Render	RenderDeferred.GBuffer
+Render	RenderDeferred.Sort
+Render	DepthNormalsPass.Sort
+Render	DepthNormalsPass.Job
+Render	ReplacementPass.Sort
+Render	ReplacementPass.Job
+Render	DepthPass.Sort
+Render	DepthPass.Job
+Render	MotionVector.RenderJob
+Render	MotionVector.Render
+Render	MotionVector.Sort
+Render	RenderForward.PrepareRenderNodes
+Render	RenderForward.AssignProjectorQueuesJob
+Render	RenderForward.RenderLoopJob
+Render	RenderForwardAlpha.Render
+Render	RenderForwardAlpha.Sort
+Render	RenderForwardAlpha.Prepare
+Render	RenderForwardOpaque.Render
+Render	RenderForwardOpaque.CollectShadows
+Render	RenderForwardOpaque.Sort
+Render	RenderForwardOpaque.Prepare
+Render	RenderDeferred.CopyDepth
+Render	BatchRenderer.RenderSingle
+Render	BatchRenderer.Flush
+Loading	AsyncReadManager.GetFileInfo
+Loading	AsyncReadManager.CloseHandleAsync
+Loading	AsyncReadManager.CloseFileAsync
+Loading	AsyncReadManager.OpenAsync
+Loading	AsyncReadManager.ReadFile
+Loading	AsyncReadManager.BeginRequest
+Loading	AsyncReadManager.SyncRequest
+Loading	AsyncReadManager.ClearMetrics
+Loading	AsyncReadManager.UpdateMetrics
+Loading	AsyncReadManager.GetMetricsSummary
+Loading	AsyncInstantiateOperation.WaitForCompletion
+Loading	AsyncInstantiateOperation.IntegrateInMainThread
+Loading	AsyncInstantiateOperation.CancelAndCleanupInMainThread
+Loading	AsyncInstantiateOperation.Create
+Loading	InstantiateMultiple.DeserializeClones.BatchJob
+Loading	InstantiateMultiple.SerializeOrigin.Job
+Loading	InstantiateMultiple.EndMultitableJob
+Loading	InstantiateMultiple.Awake
+Loading	InstantiateMultiple.IntegrateInMainThread
+Loading	InstantiateMultiple.CancelAndCleanupInMainThread
+Loading	InstantiateMultiple.CollectDataAndLaunchJobs
+Loading	InstantiateMultiple.MultitableFinalize.Job
+Loading	InstantiateMultiple.MultitableComponents.Job
+Loading	InstantiateMultiple.MultitableGameObjects.Job
+Loading	InstantiateMultiple.CollectGameObjectComponents.Job
+Loading	InstantiateMultiple.CollectGameObjectData.Job
+Loading	InstantiateMultiple.FillGameObject.Job
+Loading	InstantiateMultiple.Produce.GameObject.Job
+Loading	InstantiateMultiple.Collect.Components.Job
+Loading	InstantiateMultiple.Produce.Components.Job
+Loading	Instantiate.Copy
+Loading	Instantiate.Produce
+Loading	Instantiate.Awake
+Loading	InstantiateAsync
+Loading	Instantiate
+Loading	CoroutinesDelayedCallsCleanup
+Other	CoroutinesDelayedCalls
+Other	DelayedCallManager.HasDelayedCall
+Other	DelayedCallManager.CancelAllCallDelayed
+Other	DelayedCallManager.CancelCallDelayed
+PlayerLoop	LateBehaviourUpdate
+PlayerLoop	FixedBehaviourUpdate
+PlayerLoop	BehaviourUpdate
+Render	SpriteMeshGenerator.Simplify
+Render	SpriteMeshGenerator.TraceShape
+Render	SpriteMeshGenerator.Decompose
+Render	GraphicsStateCollection.Warmup
+Other	Image.ResizeJob
+Other	Image.FreeImageData
+Other	Image.AllocateImageData
+Render	WatermarkRender
+Render	SplashScreenRenderForeground
+Render	SplashScreenRenderBackground
+Render	SplashScreenRender
+Other	SplashScreenEnd
+Other	SplashScreenFade
+Other	SplashScreenBegin
+Render	RenderTexture.ResolveAA
+Render	Renderers.OncePerFrameUpdate
+Render	Renderers.DebugDataAlloc
+Render	SyncUpdateRendererBoundingVolumes
+Render	FinalizeUpdateRendererBoundingVolumes
+Render	UpdateRendererBoundingVolumes
+Render	ScheduleUpdateRendererBoundingVolumes
+Render	PrepareUpdateRendererBoundingVolumes
+Loading	Async.TextureProcessingFinalizeCallback
+Loading	Async.DoCopyTextureDataJob
+Loading	Async.TextureProcessingUploadCallback
+Loading	Async.TextureProcessingCompleteCallback
+Loading	Async.TextureReadCompleteCallback
+Loading	Async.PrecreateTextureJob
+Loading	Async.DoCubemapMipmapJob
+Loading	Async.ScalingAndPaddingTexture
+Loading	Async.CubemapMipSkipping
+Loading	Async.DecrunchTexture
+Loading	Async.DirectTextureUploadComplete
+Loading	Async.DirectTextureEndWrite
+Loading	Async.DirectTextureReadComplete
+Loading	Async.DirectTextureLoadStart
+Loading	Async.DirectTextureRequestGPU
+Loading	Async.DirectTextureCreate
+Loading	Async.DirectTextureLoadBegin
+Loading	Async.UploadTexture
+Loading	Async.UploadTextureBegin
+Render	RenderTarget.SetActive
+Render	RenderTarget.GrabPixels
+Other	CubemapArray.GetPixels32
+Other	CubemapArray.GetPixels
+Other	Cubemap.GetPixels
+Other	Texture3D.GetPixels32
+Other	Texture3D.GetPixels
+Other	Texture2DArray.GetPixels32
+Other	Texture2DArray.GetPixels
+Other	Texture2D.GetPixels32
+Other	Texture2D.GetPixels
+Other	CompareHashes
+Lighting	PostLoadSceneStaticLightmapSettings
+Lighting	OffsetLoadedRendererLightmapIndices
+Gui	TextRendering.RenderMeshWithDynamicChunk
+Render	Graphics.DrawProcedural
+Render	Render.LineOrTrail
+Render	Render.Mesh
+Render	Mesh.DrawVBO
+Lighting	ReduceProbes
+Vr	XR.CopyDepth
+Loading	Texture2D.Compress
+Loading	Texture.AwakeFromLoad
+Other	CubemapProcessor.ConvolutionJob
+Other	CubemapProcessor.Convolution
+Render	CustomRenderTextures.Update
+Loading	AsyncUploadManager.AsyncBufferDelete [Review Async Upload Buffer Size in Quality Settings]
+Loading	AsyncUploadManager.AsyncBufferResized [Review Async Upload Buffer Size in Quality Settings]
+Loading	AsyncUploadManager.CloseFile
+Loading	AsyncUploadManager.AsyncReadCompletion
+Loading	AsyncUploadManager.ScheduleAsyncRead
+Loading	AsyncUploadManager.ScheduleAsyncCommand
+Loading	AsyncUploadManager.ScheduleAsyncCommands
+Loading	AsyncUploadManager.AsyncResourceUploadBlocking
+Loading	AsyncUploadManager.AsyncResourceUploadGfxCallback
+Loading	AsyncUploadManager.AsyncResourceUpload
+Loading	AsyncUploadManager.AsyncResourceUploadAll
+Render	RenderTexture.GarbageCollectTemporary
+Render	FoveatedRenderingTexture
+Render	Billboard.BatchJob
+Render	CommandBuffer.AfterShadowMapPass
+Render	CommandBuffer.BeforeShadowMapPass
+Render	CommandBuffer.AfterScreenspaceMask
+Render	CommandBuffer.BeforeScreenspaceMask
+Render	CommandBuffer.AfterShadowMap
+Render	CommandBuffer.BeforeShadowMap
+Render	CommandBuffer.AfterHaloAndLensFlares
+Render	CommandBuffer.BeforeHaloAndLensFlares
+Render	CommandBuffer.AfterReflections
+Render	CommandBuffer.BeforeReflections
+Render	CommandBuffer.AfterEverything
+Render	CommandBuffer.AfterImageEffects
+Render	CommandBuffer.BeforeImageEffects
+Render	CommandBuffer.AfterForwardAlpha
+Render	CommandBuffer.BeforeForwardAlpha
+Render	CommandBuffer.AfterSkybox
+Render	CommandBuffer.BeforeSkybox
+Render	CommandBuffer.AfterImageEffectsOpaque
+Render	CommandBuffer.BeforeImageEffectsOpaque
+Render	CommandBuffer.AfterForwardOpaque
+Render	CommandBuffer.BeforeForwardOpaque
+Render	CommandBuffer.AfterFinalPass
+Render	CommandBuffer.BeforeFinalPass
+Render	CommandBuffer.AfterLighting
+Render	CommandBuffer.BeforeLighting
+Render	CommandBuffer.AfterGBuffer
+Render	CommandBuffer.BeforeGBuffer
+Render	CommandBuffer.AfterDepthNormalsTexture
+Render	CommandBuffer.BeforeDepthNormalsTexture
+Render	CommandBuffer.AfterDepthTexture
+Render	CommandBuffer.BeforeDepthTexture
+Render	RenderingCommandBuffer.PrepareKeywords
+Director	TexturePlayableOutput.ProcessFrame
+Render	CalculateLODJob
+Render	LOD.ComputeLOD
+Render	MeshRendererFinalizeUpdate
+Render	MeshRendererPrepareDispatchUpdate
+Render	MeshRenderer.ComputeScaledMesh
+Render	MeshRenderer.Render
+Render	FillQuadIndexBuffer
+Scripts	SpriteRenderer.AwakeFromLoad
+Scripts	SpriteRenderer.OnChangeSprite
+Render	CopyChannels
+Render	StaticBatching.MakeBatch
+Render	StaticBatching.KickOffBatching
+Render	StaticBatching.Finish
+Render	StaticBatching.CollectBatches
+Scripts	CombineMeshes
+Render	StaticBatching.BakeTransforms
+Render	StaticBatching.SortObjects
+Render	StaticBatching.FilterObjects
+Other	Mesh.SetIndexBufferData
+Other	Mesh.SetVertexBufferData
+Other	Mesh.SetIndexBufferParams
+Other	Mesh.SetVertexBufferParams
+Render	CombineIndices
+Render	CombineVertices
+Render	CombineMeshes
+Loading	Async.AsyncVertexDataReadCompleteCallback
+Loading	Async.ProcessRawVertexJob
+Loading	Async.UploadMesh
+Render	SkinnedMeshUpdateAllNeeded
+Render	SkinnedMeshFinalizeUpdate
+Render	SkinnedMeshPrepareDispatchUpdate
+Render	SkinnedMeshOncePerFrameUpdate
+Render	MeshSkinning.GPUBatchedSkinInPlace
+Render	MeshSkinning.GPUBatchedSkin
+Render	MeshSkinning.GPUBatchedBlendShape
+Render	MeshSkinning.GPUBatchedCopy
+Render	UpdateSkinnedMeshBoundingVolumes
+Render	MeshSkinning.CalcMatrices
+Render	MeshSkinning.SkinOnGPUNonBatched
+Render	MeshSkinning.SkinOnGPU
+Render	MeshSkinning.WaitForSkinThreads
+Render	MeshSkinning.Render
+Render	MeshSkinning.Prepare
+Render	MeshSkinning.UpdateImmediate
+Render	MeshSkinning.Update
+Render	MeshSkinning.Skin
+Render	RayTracingMeshInstanceListRenderer.WriteLightProbeInstanceData
+Render	RayTracing.BlendLightProbesJob
+Render	RayTracingMeshInstanceListRenderer.UploadBuiltinInstanceData
+Render	RayTracingMeshInstanceListRenderer.SetCustomInstanceData
+Render	RayTracingInstanceCulling.GenerateInstances
+Render	RayTracingInstanceCulling.CullingJob
+Render	RayTracingAccelerationStructure.PrepareGeometries
+Render	RayTracingAccelerationStructure.Delete
+Render	RayTracingAccelerationStructure.AddInstanceList
+Render	RayTracingAccelerationStructure.CullInstances
+Render	RayTracingAccelerationStructure.RemoveInstances
+Render	RayTracingAccelerationStructure.ClearInstances
+Render	RayTracingAccelerationStructure.Build
+Render	RayTracingAccelerationStructureManager.Update
+Render	CullResultsToVisibleReflectionProbes
+Render	CullResultsToVisibleLights
+Render	CullResultsToNativeArrays
+Render	ComputeShadowSplitMasks
+Render	ScheduleShadowSplitMasksComputation
+Render	CullShadowCastersScriptable
+Render	CullScriptable
+Render	SRPBShadow.ApplyShader
+Render	StdShadow.ApplyShader
+Render	Shadows.ExtractShaderPassContext
+Render	Shadows.ScheduleRenderJobs
+Render	Shadows.ExecuteDrawShadows
+Render	Shadows.PrepareDrawShadows
+Render	Shadows.DrawSRPBatcher
+Render	Shadows.Draw
+Render	Shadows.ExtractCasters
+Render	Shadows.SplitAndSortCasters
+Render	Shadows.Sort
+Render	SRPBatcher.DrawCommandsInjection
+Render	SRPBRender.ApplyShader
+Render	StdRender.ApplyShader
+Render	RenderLoop.ScheduleDraw
+Render	RenderLoop.DrawSRPBatcher
+Render	RenderLoop.Draw
+Render	RenderLoop.Sort
+Render	RenderLoop.Prepare
+Render	SRPBatcher.InstancedFill
+Render	SRPBatcher.Flush
+Overhead	GraphicsTexture.ReleaseUploadMemory
+Overhead	GraphicsTexture.CopyToTextureMemory
+Overhead	GraphicsTexture.AcquireUploadMemory
+PlayerLoop	TimeManager.Update
+Render	WaitForLastPresentation
+VSync	WaitForTargetFPS
+Scripts	JobHandle.CompleteAll
+Scripts	JobHandle.Complete
+Internal	CombineJobResults
+Other	Create Job System
+Internal	CombineDependencies
+Other	Create Job Queue
+Jobs	Find dependency chain
+Jobs	KickJobs
+Jobs	ScheduleAllocJob
+Jobs	EndJob
+Jobs	BeginJob
+Jobs	WaitForCompleted
+Jobs	WaitForJobGroupID
+Jobs	ScheduleJob
+Jobs	EngineJob
+Internal	CompleteAllJobs
+Lighting	JobStealing
+Internal	Idle
+Physics	BatchQuery.ResultsJob
+Loading	CollectGameObjects
+Render	InitializeEngineGraphics
+Scripts	GameObject.AddComponent
+Other	Destroy
+Other	FindMainCamera
+Loading	Initialize All BuiltinResources
+Loading	BatchDeleteObjectsThread
+Loading	BatchDeleteObjects
+Loading	CachingManager.Reset
+PlayerLoop	InitializeDefaultPlayerLoop
+PlayerLoop	ObjectDispatcher.FilterInstancesAndCreateScriptingArrayJob
+PlayerLoop	ObjectDispatcher.FilterInstancesJob
+PlayerLoop	ObjectDispatcher.FilterInstancesAndCreateScriptingArray
+PlayerLoop	ObjectDispatcher.CreateScriptingArray
+Internal	ObjectDispatcher.SortInstancesJob
+Internal	ObjectDispatcher.SortInstances
+PlayerLoop	ObjectDispatcher.CollectInstancesAndTransformsJob
+PlayerLoop	ObjectDispatcher.CollectInstancesAndTransforms
+PlayerLoop	ObjectDispatcher.CollectInstances
+PlayerLoop	ObjectDispatcher.DispatchTransformChanges
+PlayerLoop	ObjectDispatcher.DispatchTypeChanges
+Loading	UnloadScene
+Loading	SwitchToStandaloneDefaultSettings
+PlayerLoop	PlayerLoop
+PlayerLoop	GlobalEventQueue
+Other	ProcessRemoteInput
+PlayerLoop	Cleanup Unused Cached Data
+PlayerLoop	Loading.UpdatePreloading
+Gui	PlayerCleanupCachedData
+Scripts	PlayerEndOfFrame
+Render	Graphics.PresentAndSync
+Render	Device.Present
+Other	PlayerInitState
+Loading	LoadFirstScene
+Render	Initialize Graphics
+Loading	Initialize Player
+Other	SetPlayerFocus
+Other	SetPlayerPause
+Loading	MarkObjectDependencies
+Loading	MarkBehavior
+Loading	GarbageCollectWorker
+Loading	GC.BuildLiveObjectMaps
+Loading	GC.MarkSceneRootsAndReduceLiveObjects
+Loading	GC.FindLiveObjects
+Loading	ScriptableObject.OnDestroy
+Loading	GC.DeleteUnusedAssets
+Loading	GC.MarkNormalDependencies
+Loading	GC.MarkExternalDependencies
+Loading	GC.MarkStaticDependencies
+Loading	GC.MarkDependencies
+Loading	GarbageCollectAssetsProfile
+Overhead	PlayerConnection.Poll
+Network	GeneralConnection.AcquireLocalIP
+Network	Connections.Remove
+Network	Connections.Process
+Network	Connections.Poll
+Network	GeneralConnection.Poll
+Debug	PlayerConnection.Poll
+Loading	UpdatePreloading
+Loading	Preload Single Step
+Loading	PreloadManager.Stop
+Loading	Application.WaitForAsyncOperationToComplete
+Loading	Application.Integrate Assets in Background
+Loading	Application.Wait for Integration
+Loading	Application.Preload Assets
+Loading	LoadSceneOperation.CompleteAwakeSequence
+Loading	Application.LoadLevelAsync Integrate
+Loading	LoadSceneOperation
+Loading	Loading.Perform [Preloading assets]
+Overhead	Profiler.FlushMemoryCounters
+Overhead	Profiler.FlushFileIOCounters
+Overhead	Profiler.FlushCountersWithFlushOnEndOfFrame
+Other	Sampler.SetSamplersEnabled
+Internal	bar
+Internal	foo
+Loading	GfxResource.Unregister
+Loading	GfxResource.Register
+Loading	Object.SetName
+Internal	Profiler.Default
+Overhead	Profiler.FlushCounters
+Internal	Main Thread
+Internal	<Uninitialized ProfilerMarker>
+Loading	Object.Unregister
+Loading	Object.Register
+Internal	Profiler.WriteBuffer
+Render	FrameDebugger.SetEnabled
+Overhead	Profiler.SerializeStats
+Overhead	Profiler.RequestScreenshot
+Overhead	Profiler.ScreenshotUpdate
+Internal	Profiler.Callstack
+Overhead	Profiler.CollectAudioStats
+Overhead	Profiler.CollectLegacyStats
+Overhead	CollectGPUSamples
+Other	MemoryProfiler.TakeSnapshot
+Overhead	Profiler.CollectGIStats
+Overhead	Profiler.CollectUICanvasStats
+Overhead	Profiler.CollectNetworkMessagesStats
+Overhead	Profiler.CollectNetworkOperationStats
+Overhead	Profiler.CollectVideoStats
+Overhead	Profiler.CollectAudioStats
+Internal	Profiler.SessionMetadata
+Internal	Profiler.FrameMetadata
+Loading	SceneManager.LoadSceneAsyncInto
+Render	Compute.Dispatch
+Render	ApplyPass.PrepareKeywords
+Render	ShaderFromSerializedShader
+Render	Material.ResetAllCachedMaterialData
+Render	Material.SetPassFast
+Render	ApplyDeferredShaderLoadActions
+Render	Shader.WarmupAllShaders
+Render	ShaderVariantCollection.WarmupShaders
+Render	Shader.DynamicLoadGPUProgram
+Render	Shader.CreateGPUPrograms
+Render	RayTracingShadersSetupLoop.Execute
+Render	RayTracingShadersSetupLoop.SetupShadersForRange
+Render	RayTracing.SetInstanceShaders
+Render	RayTracing.Dispatch
+Render	Shader.DynamicLoadGPUProgram
+Render	Shader.CompileGPUProgram
+Render	Shader.CreateGPUProgram
+Render	Shader.EditorLoadVariant
+Loading	TextureStreamingManager.ResetMipLevels
+Loading	TextureStreamingManager.UpdateStats
+Loading	TextureStreamingManager.RemoveTexture
+Loading	TextureStreamingManager.AddTexture
+Loading	TextureStreamingManager.RemoveRenderer
+Loading	TextureStreamingManager.AddRenderer
+Loading	TextureStreamingManager.LoadMipLevels
+Loading	TextureStreamingManager.UpdateLoadingState
+Loading	TextureStreamingManager.UpdateRenderers
+Loading	TextureStreamingManager.Update
+Loading	TextureStreamingManager.CalcLoadOrder
+Loading	TextureStreamingManager.MemoryBudget
+Loading	TextureStreamingManager.UpdateJob
+Loading	TextureStreamingManager.UpdateCameras
+Loading	TextureStreamingManager.RemapResults
+Loading	TextureStreamingManager.CompactResults
+Loading	TextureStreamingManager.CopyResults
+Loading	TextureStreamingManager.Compact
+Loading	TextureStreamingManager.CopyJobData
+Other	TestStats
+Other	TestRunning
+Other	TestPrepare
+Other	Test
+Other	TransformHandle.SetHierarchyCapacity
+Other	TransformHandle.SetParent
+Other	TransformChangeSystem
+Other	Transform.SetHierarchyCapacity
+Other	Transform.SetParent
+Scripts	TransformAccessArray.Sort
+Other	Sorting tests
+Other	Sorting tests
+Other	FileVFS.IsDirectoryCreated
+Lighting	SortedHashArray.sort
+Other	FileUtilities.MoveFileOrDirectory
+Other	FileUtilities.IsParentDirectoryCreated
+Loading	Loading.ArchiveFileSystemWrite
+Loading	Loading.ArchiveFileSystemRead
+Loading	Loading.ArchiveFileSystemSize
+Loading	Loading.ArchiveFileSystemClose
+Loading	Loading.ArchiveFileSystemOpen
+Loading	Loading.ArchiveFileSystemMountFromMemory
+Loading	Loading.ArchiveFileSystemMount
+FileIO	File.Seek
+FileIO	File.Write
+FileIO	File.Read
+FileIO	File.Close
+FileIO	File.Open
+Loading	ManagedStreamFile.AllocateManagedBuffer
+Loading	ManagedStreamFile.ReadInternal
+Loading	ManagedStreamFile.Read
+Loading	Loading.MemoryFileSystemWrite
+Loading	Loading.MemoryFileSystemRead
+Loading	Loading.MemoryFileSystemSize
+Loading	Loading.MemoryFileSystemClose
+Loading	Loading.MemoryFileSystemOpen
+Memory	UnsafeUtility.Free
+Memory	UnsafeUtility.Malloc
+Render	GpuRecorder.FrameTick
+Render	CreateGpuProgram
+Render	Profiler.FlushRenderCounters
+Render	Profiler.ExceededUsedTextureStatsSlots
+Render	Profiler.CollectUsedTextureStats
+Render	Initialize Gfx Device
+Render	CreateRealGfxDevice
+Render	CreateThreadableGfxDevice
+Render	Gfx.UpdateBufferRanges
+Render	Gfx.EndTextureWrite
+Render	Gfx.BeginTextureWrite
+Render	DrawBuffersBatchMode
+Render	Gfx.CopyTextureData
+Render	Gfx.UnmapTexture
+Render	Gfx.MapTexture
+Render	Gfx.Reserve
+Render	Gfx.IntegrateTexture
+Render	Gfx.UploadTextureData
+Render	Gfx.CreateTextureThreaded
+Render	Gfx.CreateTexture
+Render	MeshSkinning.ComputeBlendShape
+Render	MeshSkinning.ComputeSkinning
+Loading	Texture.WaitForAsyncUpload
+Render	EndDynamicVBOFrame
+Render	EndGraphicsJobs
+Render	WaitForRenderJobs
+Render	PutAllGeometryJobFence
+Render	PutGeometryJobFence
+Render	ScheduleGeometryJobs
+Render	Batch.FillInstanceProperties
+Render	FrameTime.GPU
+Render	Batch.DrawInstanced
+Render	Batch.ProcessGeometryJob
+Render	Batch.DrawDynamic
+Render	Batch.DrawStatic
+Render	RenderLoopDevice.Idle
+Lighting	ComputeMetaPassHash
+Lighting	MaterialRenderer.RenderEmissive
+Lighting	MaterialRenderer.RenderAlbedo
+Lighting	MaterialRenderer.RenderMaterials
+Lighting	MaterialRenderer.MeshDraw
+Other	CompareHashes
+Lighting	ComputeEnvironmentLightingHash
+Other	CompareHashes
+Lighting	ExtractLights
+Lighting	DilateAndDownsample
+Lighting	CallbackBakingStageReached
+Lighting	ExtractLightProbeGroupsRuntime
+Director	ScriptPlayableOutput.ProcessFrame
+Director	PlayableOutput.PrepareFrame
+Director	PlayableGraph.DestroyPendingPlayables
+PlayerLoop	Director.Update
+Director	Director.PlayableManagement
+Director	Director.HouseKeeping
+Director	Director.ProcessFrame
+Director	Director.PrepareFrameJob
+Director	Director.PrepareFrame
+Director	Director.AdvanceTime
+Director	Director.SampleTime
+Loading	MonoScriptManager.CollectGarbage
+Loading	MonoScript.PopulateMethods
+Loading	BackupInstance
+Loading	LoadAssembly
+Loading	DomainReloadProfiling:SnapshotPrint
+Loading	DomainReloadProfiling:SnapshotSort
+Loading	DomainReloadProfiling:SnapshotCreate
+Loading	RebuildTransferFunctionScriptingTraits
+Loading	FinalizeReload
+Loading	LoadAllAssembliesAndSetupDomain
+Loading	BeginReloadAssembly
+Scripts	Initialize Mono
+Other	UnloadDomain
+Loading	LoadAssemblies
+Loading	ReloadAssembly
+Loading	RebuildNativeTypeToScriptingClass
+Loading	RebuildCommonClasses
+Loading	CreateAndSetChildDomain
+Loading	ReleaseScriptingObjects
+Other	GlobalCallbacks.logCallback
+Scripts	Script RebuildFromAwake
+Loading	MonoScript.Renew
+Loading	MonoScript.Release
+GC	GarbageCollector.CollectIncremental
+Loading	Mono.JIT
+GC	Mono.DomainUnload
+GC	GC.Finalizer
+Memory	GC.Alloc
+GC	GC.Resize
+GC	GC.Collect
+Internal	Profiler.CollectMethodsMetadata
+Loading	ManagedObjectProxy.Cleanup
+Loading	ManagedObjectProxy.Init
+Scripts	Scripting.GetDefaultExecutionOrder
+Scripts	Scripting.GetRequiredComponents
+Scripts	Scripting.GetParentTypeDisallowingMultipleInclusion
+Loading	BackupScriptedObjects
+Loading	AwakeScriptedObjects
+Loading	RestoreManagedReferences
+Loading	ReadObjectFromSerializedFile
+Loading	Loading.LoadFileCompletely
+Loading	LoadFileThreaded
+Loading	LoadFileThreaded_LoadObjects
+Loading	Loading.LoadRemainingPreallocatedObjects
+Loading	LoadObjectsThreaded
+Loading	AwakeFromLoad Threaded
+Loading	IntegrateAllThreadedObjects
+Loading	Loading.ReadObjectThreaded
+Loading	Loading.LoadFileHeaders
+Loading	Loading.RegisterAndAwakeAssetsTimeSliced
+Loading	Loading.LoadFromActivationQueue stalled [wait for loading operation to finish]
+Loading	Loading.LoadObjectsThreaded
+Loading	Loading.LockPersistentManager
+Loading	Loading.IsObjectAvailable
+Loading	Loading.LoadFile
+Loading	Loading.ReadObject
+Loading	Loading.FindInThreadedActivationQueue
+Loading	Loading.WriteFile
+Loading	Loading.IDRemapping
+Loading	Loading.MakeObjectPersistent
+Loading	Loading.MakeObjectUnpersistent
+Loading	Loading.AwakeFromLoad
+FileIO	OpenWin32Handle
+FileIO	OpenDirectStorageHandle
+Render	GfxDeviceVK.ExecuteCommandList
+Render	GfxDeviceVK.Present
+Render	GfxDeviceVK.SyncSubmission
+Render	CreatePSO.Job
+Render	VKUploadBuffer.Deallocate
+Render	VKUploadBuffer.Allocate
+Render	AcquireNextFrame
+Render	CreateGraphicsPipelineImpl
+Render	Gfx.CreateBufferResource
+Render	SplitJobConsumer
+Render	JobConsumer
+Render	WaitForRenderJobs
+Render	CreateGraphicsPipelineAsync
+Render	CreateVKGfxDevice
+Lighting	RadiosityDataManager.PurgeProbeSets
+Lighting	RadiosityDataManager.PurgeSystems
+Lighting	RadiosityDataManager.AddAlbedoData
+Lighting	RadiosityDataManager.AddRadiosityData
+Lighting	RadiosityDataManager.AddVisibilityData
+Lighting	RadiosityDataManager.AddInputWorkspace
+Other	CompareHashes
+Lighting	EnlightenRuntimeManager.UpdateLights.Init
+Lighting	EnlightenRuntimeManager.UpdateLights.Enqueue
+Lighting	EnlightenRuntimeManager.UpdateAlbedo
+Lighting	EnlightenRuntimeManager.RemoveCustomLights
+Lighting	EnlightenRuntimeManager.AddCustomLights
+Lighting	EnlightenRuntimeManager.Prepare
+Lighting	EnlightenRuntimeManager.SyncRuntimeData
+Lighting	EnlightenRuntimeManager.LoadSystemsData
+Lighting	EnlightenRuntimeManager.LoadProbeSetsData
+Lighting	EnlightenRuntimeManager.UpdateGpuTexture
+Lighting	EnlightenRuntimeManager.PostUpdate
+Lighting	EnlightenRuntimeManager.GetCachedSystemRenderers
+Lighting	EnlightenRuntimeManager.UpdateProbeSets
+Lighting	EnlightenRuntimeManager.UpdateSystems
+Lighting	EnlightenRuntimeManager.UpdateEnvironmentLighting
+Lighting	EnlightenRuntimeManager.UpdateLights.Add
+Lighting	EnlightenRuntimeManager.UpdateLights.Remove
+Lighting	EnlightenRuntimeManager.UpdateLights
+Lighting	EnlightenRuntimeManager.UpdateMaterialsScheduledAsync
+Lighting	EnlightenRuntimeManager.UpdateMaterialsScheduled
+Lighting	EnlightenRuntimeManager.UpdateMaterialsForSystem
+Lighting	EnlightenRuntimeManager.FastUpdateEmissive
+Lighting	EnlightenRuntimeManager.ApplyAlbedoData
+Lighting	EnlightenRuntimeManager.RebuildCachedSystemRenderers
+Lighting	EnlightenRuntimeManager.PatchLightmapsOnLightmapSettings
+Other	CompareHashes
+Render	CreateD3D11GfxDevice
+Render	IDXGISwapChain::Present
+Render	GfxDeviceD3D11.RefreshSafeFrame
+Render	GfxDeviceD3D11.PopEventQuery
+Render	GfxDeviceD3D11.WaitForQueuedPresentsToComplete
+Render	BufferD3D11.UpdateBuffer
+Render	CreateGraphicsPipelineImpl
+Render	D3D12PipelineCacheDeletePipelineCache
+Render	D3D12PipelineCacheSavePipelineCache
+Render	D3D12PipelineCacheStorePipeline
+Render	D3D12PipelineCacheLoadGraphicsPipeline
+Render	D3D12PipelineCacheInit
+Render	D3D12PipelineCacheCheckFeatureSupport
+Render	D3D12PipelineCacheDestroy
+Render	D3D12PipelineCacheCreate
+Render	D3D12CreateSerializedKey
+Render	BufferD3D12.InitializeResource
+Render	BufferD3D12.CreateBufferResource
+Render	BufferD3D12.UpdateInternal
+Render	BufferD3D12.Reinitialize
+Render	BufferD3D12.CleanupResource
+Render	GfxTask_PluginEventAndData
+Render	GfxTask_ReadValue
+Render	GfxTask_UnmapTiledResource
+Render	GfxTask_MapTiledResource
+Render	GfxTask_UpdateCopyFence
+Render	GfxTask_WaitOnGpuFence
+Render	GfxTask_InsertGpuFence
+Render	GfxTask_InsertCopyGpuFence
+Render	GfxTask_RecycleGfxDeviceWorker
+Render	GfxTask_RecycleGfxDevice
+Render	GfxTask_Present
+Render	GfxTask_DeleteBuffer
+Render	GfxTask_ReleaseAsyncCommandHeader
+Render	GfxTask_ExecuteFromPlugin
+Render	GfxTask_Execute
+Render	GfxTask_SyncJobFence
+Render	GfxDeviceD3D12.ResourceBarriers
+Render	GfxDeviceD3D12.ExecuteCommandList
+Render	GfxDeviceD3D12.Reuse
+Render	GfxDeviceD3D12.Swap
+Render	D3D12UploadBuffer.Wait
+Render	D3D12UploadBuffer.Deallocate
+Render	D3D12UploadBuffer.Allocate
+Render	D3D12ClientScratchAllocator.ActivateClientScratchBuffer
+Render	D3D12ClientScratchAllocator.ReleaseAllUnusedMemory
+Render	D3D12ClientScratchAllocator.ReclaimMemory
+Render	D3D12ScratchAllocator.ReleaseAllUnusedMemory
+Render	D3D12ScratchAllocator.ReclaimScratchBuffers
+Render	D3D12ScratchAllocator.ReclaimMemory
+Render	D3D12ScratchAllocator.AdvanceFrameAndReclaim
+Render	D3D12ScratchAllocator.DestroyScratch
+Render	D3D12ScratchAllocator.AllocateOverflow
+Render	D3D12ScratchAllocator.AllocateNewScratch
+Render	D3D12CreateSerializedKey
+Render	CreateResourceWithTag
+Render	CreateCommittedResourceWithTag
+Render	SplitJobConsumer
+Render	CreateGraphicsPipelineAsync
+Render	GfxDeviceD3D12Base_InvalidateState
+Render	CreateGfxDeviceD3D12
+Render	GfxDeviceD3D12Base
+Render	CreateD3D12BaseDevice
+Render	CreateD3D12GfxDevice
+Render	GfxDeviceD3D12.ReserveScratchMemory
+Render	GfxDeviceD3D12.FinishRenderingWithMessagePump
+Render	GfxDeviceD3D12.FinishRendering
+Render	GfxDeviceD3D12.WaitForGPU
+Render	D3D12CreateSerializedKey
+Render	CreatePSO.Job
+Render	GraphicsCaps.InitD3D12
+Render	InitializeD3D12.CreateD3D11On12Device
+Render	InitializeD3D12.D3D12_CreateCommandQueue
+Render	InitializeD3D12.CreateCommandQueues
+Render	InitializeD3D12.CreateDevice
+Render	InitializeD3D12.EnumAdapter
+Render	InitializeD3D12.LoadDxgi
+Render	InitializeD3D12.LoadD3D12
+Render	InitializeD3D12.LoadD3D11
+Render	InitializeD3D12
+Render	InitializeD3D12DebugLayer
+VSync	DXGI.WaitOnSwapChain
+Render	D3D12RayTracingStateObject.CacheShaderIdentifiers
+Render	gD3D12SetHitGroupShadersJob
+Render	GfxDeviceD3D12.SetRayTracingInstanceShaders
+Render	GfxDeviceD3D12.BuildRayTracingAccelerationStructures
+Render	GfxDeviceD3D12.UpdateRayTracingAccelerationStructures
+Render	GfxDeviceD3D12.BuildTopLevelAccelerationStructure
+Render	BuildBottomLevelAccelerationStructure
+Render	AllocateBottomLevelAccelerationStructure
+Render	GfxDeviceD3D12.BuildBottomLevelAccelerationStructures
+Render	GfxDeviceD3D12Base.DispatchRayTracingProgram
+Render	D3D12RayTracingState.CreateCollection
+Render	D3D12RayTracingState.Create
+Render	D3D12RayTracingState.SetShaderRecordDescriptors
+Render	D3D12RayTracingState.SetDescriptorHeaps
+Render	D3D12RayTracingState.Setup
+Render	D3D12RayTracingState.ResourceBarriers
+Render	D3D12RayTracingState.Transition
+Render	D3D12RayTracingState.SetGlobalDescriptorTables
+Render	WriteHitGroupRecordsJobKernel
+Render	D3D12RayTracingState.WriteHitGroupRecords
+Render	D3D12RayTracingState.WriteShaderTableRecords
+Render	D3D12RayTracingShaderRuntimeData.GetGlobalResources
+Render	CreateGLESGfxDevice
+Render	Create GfxDeviceClient
+Render	Create Client Gfx Device Main
+Render	CreateGfxDeviceWorker
+Render	Gfx.EndAsyncJobFrame
+Render	Gfx.GetComputeBufferData_Request
+Render	Gfx.ReadbackImage
+Render	Gfx.CaptureScreenshot
+Render	Gfx.FinishRendering
+Render	Gfx.WaitForRenderThread
+Render	Gfx.WaitForPresentOnGfxThread
+Render	RenderLoop
+Internal	Gfx.WaitForGfxCommandsFromMainThread
+Other	Webcam.UploadTexture
+Other	Webcam.Update
+Network	Ping
+Render	GfxDeviceUGK.EndAsyncJobFrame
+Render	SetShaders
+Render	CreateRenderState
+Render	WaitFrameSwapchain
+Render	PresentSwapchain
+Render	SubmitGraph
+Render	SubmitAndPresentJob
+Other	CompareHashes
+Other	Webcam.ConversionNV12
+Other	Webcam.ConversionYUY2
+Other	Webcam.ConversionBGR
+Other	CompareHashes
+Render	LineRenderer.Render
+Render	LineRenderer.RenderGeometryJob
+Render	LineRenderer.ScheduleGeometryJobs
+Render	Mesh.CalcBoneBounds
+Render	Mesh.CreateMesh
+Loading	Mesh.UploadMeshData
+Loading	Mesh.AwakeFromLoad
+Other	Mesh.RecalculateNormals
+Render	Mesh.CopyTransformed
+Other	QualitySettings.ApplyChanges
+Render	TrailRenderer.Render
+Render	TrailRenderer.RenderGeometryJob
+Render	TrailRenderer.ScheduleGeometryJobs
+Other	LogStringToConsole
+Render	Shader.ParseMainThread
+Render	Shader.ParseThreaded
+Render	Shader.MainThreadCleanup
+Loading	Load Default Shaders
+Render	GPUProfiler.EndQueries
+Render	GPUProfiler.BeginQueries
+Render	Gfx.PresentFrame
+Render	Gfx.SetRenderTarget
+Render	Gfx.DrawDynamic
+Render	Gfx.UpdateAsyncReadbackData
+Render	Gfx.RequestAsyncReadbackData
+Render	Gfx.InitializeBuffer
+Render	Gfx.UploadTexture
+Virtual Texturing	VirtualTexturing.Procedural.GetActiveRequestInfos
+Virtual Texturing	VirtualTexturing.Procedural.GetActiveRequests
+Overhead	Profiler.CollectVTStats
+Virtual Texturing	VirtualTexturingManager.UpdateTilesetConstantBuffers
+Virtual Texturing	VirtualTexturingManager.SetCpuCacheSizeRT
+Virtual Texturing	VirtualTexturingManager.InvalidateRegionRT
+Virtual Texturing	VirtualTexturingManager.RequestRegionRT
+Virtual Texturing	VirtualTexturingManager.FindTextureStackHandle
+Virtual Texturing	VirtualTexturingManager.PostLoadTileSetRT
+Virtual Texturing	VirtualTexturingManager.LoadProceduralTileSetRT
+Virtual Texturing	VirtualTexturingManager.GetActiveRequests
+Virtual Texturing	VirtualTexturingManager.OpenProcedural
+Virtual Texturing	VirtualTexturingManager.DecRefTextureStackHandle
+Virtual Texturing	VirtualTexturingManager.IncRefTextureStackHandle
+Virtual Texturing	VirtualTexturingManager.GetShaderParametersId
+Virtual Texturing	VirtualTexturingManager.GetShaderParametersHandle
+Virtual Texturing	VirtualTexturingManager.ProcessFeedback
+Virtual Texturing	VirtualTexturingManager.UpdatePreloadMipsRT
+Virtual Texturing	VirtualTexturingManager.UpdateRT
+Virtual Texturing	VirtualTexturingManager.Update
+Virtual Texturing	GraphineGfxDevice.UploadGPURectangles
+Virtual Texturing	GraphineGfxDevice.UploadTiledRectangles
+Virtual Texturing	GraphineGfxDevice.UploadDiscardRectangles
+Virtual Texturing	VirtualTextureResolver.FlushInternal
+Virtual Texturing	VirtualTextureResolver.InitInternal
+Virtual Texturing	VirtualTextureResolver.Process.Update
+Virtual Texturing	VirtualTextureResolver.Process
+Virtual Texturing	TranslationTableGenerator.UpsampleGPUSubmission.ConstantBufferUpdate
+Virtual Texturing	TranslationTableGenerator.UpsampleGPUSubmissionDispatch
+Virtual Texturing	TranslationTableGenerator.UpsampleGPUSubmission
+Virtual Texturing	TranslationTableGenerator.Upsample
+Virtual Texturing	TranslationTableGenerator.Replace
+Virtual Texturing	TranslationTableGenerator.Update
+Virtual Texturing	VirtualTexturingUploadStrip.Memcpy
+Virtual Texturing	VirtualTexturingUploadStrip.Map
+Virtual Texturing	VirtualTexturingBatchUploader.UploadRectangle
+Virtual Texturing	VirtualTexturingBatchUploader.FlushUploads
+Virtual Texturing	VirtualTexturingManager.MarkRequestsFinished
+Virtual Texturing	VirtualTexturingManager.GetActiveRequestInfos
+Virtual Texturing	VirtualTexturing.Context.ProcessPackedTiles.MakeTileResident
+Virtual Texturing	VirtualTexturing.Context.ProcessPackedTiles.ComputePixelImportance
+Virtual Texturing	VirtualTexturing.Context.ProcessPackedTiles
+Network	TransportCurl.DoRequest
+Network	DownloadHandlerBuffer.OnReceiveData
+Render	TextRendering.Cleanup
+Gui	TextRendering.Render
+Render	Font.CacheFontForText
+UI Render	UGUI.Rendering.UpdateBatches
+UI Render	UGUI.Rendering.EmitWorldScreenspaceCameraGeometry
+UI Render	UGUI.Rendering.EmitGeometryForCamera
+UI Render	UGUI.Rendering.EmitScreenSpaceCamerasGeometryForCamera
+UI Render	UI.RenderOverlays
+Render	Canvas.RenderSubBatch
+Render	Canvas.PrepareBatches
+Render	Canvas.GeometryJob
+Render	Canvas.PrepareBatchesJob
+Render	Canvas.SortJob
+Render	Canvas.CombineInstructionsJob
+Render	Canvas.SplitInstructionsJob
+Render	Canvas.Sort
+Render	CanvasRenderer.SyncClipRect
+Render	CanvasRenderer.SyncWorldRect
+Render	CanvasRenderer.SyncTransform
+Other	Canvas.OnAllAssetImport
+UI Render	Canvas.BuildBatch
+UI Render	Canvas.RenderOverlays
+UI Render	Render
+UI Layout	Layout
+Audio	AudioSource.Update
+Audio	AudioManager.FixedUpdate
+Audio	AudioManager.Update
+Audio	AudioManager.GetMemory
+Loading	Init FMOD
+Audio	AudioManager.MarkAudioSourceOneShotDependencies
+Audio	Audio.FMODSystemUpdate
+Audio	Audio.Thread
+Audio	AudioProfiler.CaptureFrame
+Audio	AudioProfiler.CaptureAudioClips
+Audio	AudioProfiler.CaptureDSPNodes
+Audio	AudioProfiler.CaptureChannelGroup
+Director	AudioPlayableOutput.ProcessFrame
+Audio	AudioClip.CreateFSBDataAudioSampleProvider
+Audio	AudioClip.CreateFSBStreamingAudioSampleProvider
+Audio	AudioClip.CreateFileStreamingAudioSampleProvider
+Audio	AudioClip.CreateMemoryAudioSampleProvider
+Audio	AudioClip.CreateAudioSampleProvider
+Audio	SoundManager.GetHandle
+Audio	SoundManager.CreateSoundInternal
+Audio	SoundManager.UpdateChannels
+Audio	SoundManager.IntegrateFMODSound
+Audio	SoundManager.LoadFMODSound
+Audio	SoundManager.Update
+Audio	SoundHandle.Instance.AsyncReadCallbackStatic
+Audio	SoundHandle.Instance.FinalizeLoading
+Audio	SoundHandle.Instance.UpdateLoadState
+Audio	SoundHandle.Instance.LoadCompressedBackground
+Audio	SoundHandle.Instance.Dispose
+Audio	SoundHandle.Instance.CreateChannel
+Audio	SoundHandle.Instance.Destructor
+Audio	StreamingSoundDecoder.Stop
+Audio	StreamingSoundDecoder.Seek
+Audio	StreamingSoundDecoder.ReadData
+Audio	SoundDecoder.ConvertSamples
+Audio	SoundDecoder.SampleFramesRequired
+Audio	SoundDecoder.Produce
+Other	YuvToRgb
+Other	YuvToRgbProcess
+Loading	StopVideoTextures
+Other	WebCamTexture.GetPixels32
+Other	WebCamTexture.GetPixels
+Audio	PlatformAudioStream.DataCallback
+Audio	PlatformAudioStream.UpdateState
+Audio	PlatformAudioStream.WriteOutputData
+Audio	PlatformAudioStream.WriteInputData
+Audio	PlatformAudioStream.ReadData
+Audio	PlatformAudioStream.Stop
+Audio	PlatformAudioStream.Start
+Audio	PlatformAudioStream.StreamDestructor
+Audio	PlatformAudioStream.StreamConstructor
+Audio	PlatformAudioPlugin.ProduceInputData
+Audio	PlatformAudioPlugin.IsInputDataAvailable
+Audio	PlatformAudioPlugin.ConsumeOutputData
+Audio	PlatformAudioPlugin.IsOutputDataNeeded
+Audio	PlatformAudioPlugin.GetDeviceError
+Audio	PlatformAudioPlugin.StopDevice
+Audio	PlatformAudioPlugin.StartDevice
+Audio	PlatformAudioPlugin.GetDeviceDescription
+Audio	PlatformAudioPlugin.GetNumDevices
+Audio	PlatformAudioPlugin.HasDeviceListChanged
+Audio	PlatformAudioPlugin.EnumerateDevices
+Audio	PlatformAudioPlugin.Update
+Audio	PlatformAudioPlugin.Shutdown
+Audio	PlatformAudioPlugin.Init
+Audio	PlatformAudioManager.Update
+Audio	PlatformAudioManager.EnumerateDevices
+Audio	PlatformAudioDevice.UpdateStreams
+Audio	PlatformAudioDevice.IsAudioStreamAttached
+Audio	PlatformAudioDevice.RemoveAudioStream
+Audio	PlatformAudioDevice.AddAudioStream
+Audio	PlatformAudioDevice.MergePlaybackStreams
+Audio	PlatformAudioDevice.Stop
+Audio	PlatformAudioDevice.Start
+Audio	PlatformAudioDevice.MixThread
+Audio	FmodStreamShutdown
+Audio	FmodStreamStop
+Audio	FmodStreamStart
+Audio	FmodOutputStreamInit
+Audio	PlatformAudioSampleBuffer.ConverterDataCallback
+Audio	PlatformAudioSampleBuffer.ConvertAndReadData
+Audio	PlatformAudioSampleBuffer.Write
+Audio	PlatformAudioSampleBuffer.ReleaseWriteBuffer
+Audio	PlatformAudioSampleBuffer.GetWriteBuffer
+Audio	PlatformAudioSampleBuffer.Read
+Audio	PlatformAudioFormatConverter.Process
+Audio	PlatformAudioFormatConverter.Create
+Video	VideoMediaOutput.UpdateTextures
+Video	VideoPlayer.DecodeNextFrame
+Video	VideoPlayer.DestroyPlayback
+Video	VideoPlayer.CleanupPlayback
+Video	VideoPlayer.SetupPlayback
+Video	VideoPlayer.OpenPlayback
+Video	VideoPlayer.Loop
+Video	VideoPlayer.Seek
+Video	VideoPlayer.InitTexture
+Video	VideoPlayer.InvokeScriptCallbacks
+Video	VideoPlayer.Stop
+Video	VideoPlayer.Render
+Video	VideoPlayer.Update
+Video	VideoPlayer.Prepare
+Video	VP8VideoMedia.AddVideoFrame.EncodeYUV
+Video	VP8VideoMedia.AddVideoFrame.Memset
+Video	VP8VideoMedia.VpxEncodeFrame
+Video	WindowsVideoTextureOutput.RecreateDevice
+Video	WindowsVideoTextureOutput.OpenSharedResource
+Video	WindowsVideoTextureOutput.OpenHandle
+Video	WindowsVideoTextureOutput.GetHandle
+Video	WindowsVideoTextureOutput.ReleaseNative
+Video	WindowsVideoTextureOutput.Blit
+Video	WindowsVideoTextureOutput.FlushDevice
+Video	WindowsVideoMedia.GetNextAudioSamples
+Video	WindowsVideoMedia.DecodeEnqueue
+Video	WindowsVideoMedia.DecodeRead
+Video	WindowsVideoMedia.Convert
+Video	WindowsVideoMedia.WriteSample
+Video	WindowsVideoMedia.ToBitmap
+Video	WindowsVideoMedia.CreateBuffer
+Video	WindowsVideoMedia.AddVideoFrame
+Video	WindowsVideoMedia.InitMediaFoundation
+Physics	Physics.BoxCastNonAlloc
+Physics	Physics.CapsuleCastNonAlloc
+Physics	Physics.RaycastNonAlloc
+Physics	Physics.OverlapBoxNonAlloc
+Physics	Physics.OverlapCapsuleNonAlloc
+Physics	Physics.OverlapSphereNonAlloc
+Physics	Physics.OverlapBoxUserCollect
+Physics	Physics.OverlapBox
+Physics	Physics.BoxCastAll
+Physics	Physics.BoxCast
+Physics	Physics.CheckBox
+Physics	Physics.CapsuleCastAll
+Physics	Physics.CapsuleCast
+Physics	Physics.SphereCastNonAlloc
+Physics	Physics.SphereCastAll
+Physics	Physics.SphereCast
+Physics	Physics.CheckSphere
+Physics	Physics.OverlapCapsule
+Physics	Physics.OverlapSphere
+Physics	Physics.CheckCapsule
+Physics	Physics.RaycastAll
+Physics	Physics.Raycast
+Overhead	Profiler.CollectPhysicsStats
+Physics	Physics.SyncBatchQueries
+Physics	Physics.HandleArticulationHierarchyChanges
+Physics	Physics.HandleBodyHierarchyChanges
+Physics	Physics.HandleColliderHierarchyChanges
+Physics	Physics.ReadTransforms
+Physics	Physics.SyncTransforms
+Physics	Physics.PublishResultsStage
+Physics	Physics.RunSimulationStage
+Physics	Physics.PrepareSimulationStage
+Physics	Physics.UpdateVehicles
+Physics	Physics.UpdateArticulations
+Physics	Physics.UpdateRigidbodies
+Physics	Physics.Simulate
+Physics	Physics.InterpolationSorting
+Physics	Physics.Interpolation
+Physics	Physics.FetchResults
+Physics	FastCookTriangleMesh
+Physics	Rigidbody.SetKinematic [Re-create non-convex MeshCollider for Rigidbody]
+Physics	Rigidbody.SetKinematic
+Physics	Rigidbody.SweepTestAll
+Physics	Rigidbody.SweepTest
+Physics	Physics.SyncRigidbodyTransformBatchJob
+Physics	Physics.SyncColliderTransformBatchJob
+Physics	Physics.WriteRigidbodyPoses
+Physics	Physics.WriteColliderPoses
+Physics	Physics.CalculateChangedColliderTransforms
+Physics	Physics.CalculateChangedBodyTransforms
+Physics	Physics.CreateHeightField
+Physics	Physics.BakeScaleIntoVertexData
+Physics	BatchQuery.ExecuteSpherecastJob
+Physics	BatchQuery.ExecuteRaycastJob
+Physics	BatchQuery.ExecuteOverlapSphereJob
+Physics	BatchQuery.ExecuteOverlapCapsuleJob
+Physics	BatchQuery.ExecuteOverlapBoxJob
+Physics	BatchQuery.ExecuteClosestPointJob
+Physics	BatchQuery.ExecuteCapsulecastJob
+Physics	BatchQuery.ExecuteBoxcastJob
+Physics	Physics.StoreInterpolationPoses
+Physics	Physics.SendJointBreakEvents
+Physics	Physics.SendContactEvents
+Physics	Physics.TriggerStayCacheMaintenanceJob
+Physics	Physics.SendTriggerEvents
+Physics	Physics.SendEvents
+Physics	Physics.ClearSceneBuffers
+Physics	WheelCollider.Create
+Scripts	Monobehaviour.OnMouse_
+UI Render	FontEngine.GetOpenTypeLayoutTables
+UI Render	FontEngine.Get_GSUB_Scripts
+UI Render	FontEngine.Get_GSUB_Features
+UI Render	FontEngine.Get_GSUB_Lookups
+UI Render	FontEngine.Get_GSUB_Table
+UI Render	FontEngine.Get_GPOS_Scripts
+UI Render	FontEngine.Get_GPOS_Features
+UI Render	FontEngine.Get_GPOS_Lookups
+UI Render	FontEngine.Get_GPOS_Table
+Render	FontEngine.GlyphRasterizer.Calculate3x3AAEDT
+UI Render	FontEngine.GetMarkToLigatureFeatures
+UI Render	FontEngine.GetMarkToMarkFeatures
+UI Render	FontEngine.GetMarkToBaseFeatures
+UI Render	FontEngine.GetPairAdjustmentRecords
+UI Render	FontEngine.GetChainingContextualSubstitutionRecords
+UI Render	FontEngine.GetContextualSubstitutionRecords
+UI Render	FontEngine.GetLigatureSubstitutionRecords
+UI Render	FontEngine.GetAlternateSubstitutionRecords
+UI Render	FontEngine.GetMultipleSubstitutionRecords
+UI Render	FontEngine.GetSingleSubstitutionRecords
+UI Render	FontEngine.GetSingleAdjustmentRecords
+UI Render	FontEngine.OpenTypeValidation
+UI Render	FontEngine.GetOpenTypeFontFeatures
+UI Render	FontEngine.LoadFontFace_From_Cache
+UI Render	FontEngine.LoadFontFace_From_Memory
+UI Render	FontEngine.LoadFontFace_From_File
+UI Render	FontEngine.LoadFontFace
+Render	FontEngine.RenderGlyphJob
+Text	AlignAndGenerateVertices
+Text	LayoutText
+Text	BestFitText
+Text	ShapeText
+Text	LookupFontText
+Text	BidiText
+Text	MeasureText
+Text	GenerateTextMesh
+Gui	TextCoreRendering.Render
+Gui	GUI.ProcessEvents
+Gui	GUI.Repaint
+Render	UIR.Job.CopyMesh
+Render	UIR.Job.ConvertMesh
+Render	UIR.Job.Nudge
+Other	VectorAPI_FillGenerateMesh
+Other	VectorAPI_Tessellate_RemapNewVertices
+Other	VectorAPI_Tessellate_LibTess
+Other	VectorAPI_Tessellate
+Other	VectorAPI_GenerateFilledArcs
+Other	VectorAPI_Fill
+Render	UIR.DrawChain
+Render	UIR.DrawRanges
+Other	VectorAPI_StrokeDash
+Other	VectorAPI_StrokeCap
+Other	VectorAPI_StrokeJoin
+Other	VectorAPI_StrokeBezier
+Other	VectorAPI_StrokeArcTo
+Other	VectorAPI_StrokeArc
+Other	VectorAPI_StrokeLine
+Other	VectorAPI_Stroke
+Vr	XR.Display.UpdateLateLatchingRenderPoses
+Vr	XR.LateLatchPatch
+Vr	XR.LateLatchSetUnder
+Vr	XR.LateLatchSetAbove
+Vr	XR.LateLatchUpdate
+Vr	XR.Display.BlitToMirrorViewRenderTarget
+Vr	XR.Display.Stop
+Vr	XR.Display.PopulateNextFrameDesc
+Vr	XR.Display.SubmitCurrentFrame
+Vr	XR.Display.Start
+Vr	XR.Display.BlitMirrorViewNative
+Vr	XR.BlitDepth
+Vr	XR.AcquireFromProvider
+Vr	XR.CopyMeshData
+Vr	XR.TransformMeshData
+Vr	XR.ProcessMeshJob
+Vr	XR.ReleaseMeshData
+Vr	XR.AcquireMeshData
+Vr	XR.WriteMeshData
+Vr	XR.BlitDepth
+Vr	XR.MirrorToGameView
+Vr	XR.DeviceSDK
+Vr	XR.SetRenderTarget
+Vr	XR.Blit
+Vr	XR.UpdateInput
+Vr	XR.CheckForDevice
+VSync	XR.WaitForGPU
+VFX	VFX.ParticleSystem.BuildPrefixSum
+VFX	VFX.ParticleSystem.BatchUpdateStrip
+VFX	VFX.ParticleSystem.BatchReadbackCount
+VFX	VFX.ParticleSystem.BatchReadbackBounds
+VFX	VFX.ParticleSystem.BatchUpdate
+VFX	VFX.ParticleSystem.BatchInit
+VFX	VFX.ParticleSystem.BatchCopyDeadListCount
+VFX	VFX.ParticleSystem.BatchUploadVisibleIndirectionBuffer
+VFX	VFX.ParticleSystem.BatchUploadStepData
+VFX	VFX.ParticleSystem.RenderMeshIndirect
+VFX	VFX.ParticleSystem.RenderMesh
+VFX	VFX.ParticleSystem.RenderHexahedronIndirect
+VFX	VFX.ParticleSystem.RenderHexahedron
+VFX	VFX.ParticleSystem.RenderOctagonIndirect
+VFX	VFX.ParticleSystem.RenderOctagon
+VFX	VFX.ParticleSystem.RenderQuadIndirect
+VFX	VFX.ParticleSystem.RenderQuad
+VFX	VFX.ParticleSystem.RenderTriangleIndirect
+VFX	VFX.ParticleSystem.RenderTriangle
+VFX	VFX.ParticleSystem.RenderLineIndirect
+VFX	VFX.ParticleSystem.RenderLine
+VFX	VFX.ParticleSystem.RenderPointIndirect
+VFX	VFX.ParticleSystem.RenderPoint
+VFX	VFX.MeshSystem.Render
+VFX	VFX.GetBatchedEffectInfo
+VFX	VFXBatch.PostUpdate
+VFX	VFXBatch.PreUpdate
+VFX	VFXBatch.Update
+VFX	VFX.PrepareSingleInstance
+VFX	VFX.SumIndirectCount
+VFX	VFX.CopyIndirectCount
+VFX	VFX.SortBuffer
+VFX	VFX.InitializeBoundsBuffer
+VFX	VFX.ZeroInitializeBuffer
+VFX	VFX.InitializeDeadListBuffer
+VFX	VFX.CopyBuffer
+VFX	VFX.FillIndirectRenderArgs
+VFX	VFX.ProcessCamera
+VFX	VFX.PrepareCamera
+VFX	VFX.SetupPerMaterialInstanceIndicesJob
+VFX	VFX.CollectShadowCullResults
+VFX	VFX.ProcessCommandList
+VFX	VFX.ScheduleJobs
+VFX	VFX.Prepare
+VFX	VFX.NotifyDeletedAsset
+VFX	VFX.NotifyModifiedAsset
+VFX	VFX.Update
+VFX	VisualEffect.Transfer
+VFX	VisualEffect.Simulate
+VFX	VisualEffect.Update
+VFX	VisualEffect.PrepareMaterial
+VFX	VFXRenderer.PrepareRenderNode
+VFX	VFXRenderer.AddAsRenderNode
+VFX	VFX.CullJob
+VFX	VFX.CullJob
+Loading	AssetBundle.UnloadAsync.Integrate.CleanupStorage
+Loading	AssetBundle.UnloadAsync.Integrate.CloseFiles
+Loading	AssetBundle.UnloadAsync.Integrate.DestroyObjects
+Loading	AssetBundle.UnloadAsync.Integrate
+Loading	AssetBundle.UnloadAsync.UnmapStreams
+Loading	AssetBundle.UnloadAsync.SortInstanceIds
+Loading	AssetBundle.UnloadAsync.CollectInstanceIDs
+Loading	AssetBundle.UnloadAsync.Perform
+Loading	AssetBundles.LoadFromFile
+Loading	AssetBundle.Unload
+Other	AssetBundles.RecompressBundle
+Loading	AssetBundle.asset/allAssets [Forced assets loading]
+Loading	AssetBundle.PerformAssetLoad
+Loading	AssetBundle.allAssets
+Loading	AssetBundle.asset
+Loading	AssetBundle.LoadAssetAsync [Collecting dependencies]
+Loading	AssetBundle.LoadAssetAsync
+Loading	AssetBundles.LoadFromManagedStream
+Loading	AssetBundleLoadFromAsyncOperation.IsCrc32Valid
+Loading	AssetBundle.LoadBundleObject
+Loading	AssetBundle.LoadAssetBundle
+Loading	AssetBundle.LoadAsset
+Render	LODTreeInstanceRenderer.UpdateWind
+Render	QuadTreeNode.Render
+Render	DetailInstances.BuildCB
+Render	DetailInstances.BatchingWithCB
+Render	TreeRenderer.UpdateTreeSceneNodes
+Render	TreeRenderer.UpdateVisibility
+Render	TreeRenderer.TreeUpdated
+Render	TreeRenderer.Render
+Render	TerrainManager.CullAllTerrains
+Render	Terrain.Trees.OnWillRender
+Render	Terrain.Trees.Render
+Render	Terrain.Details.Render
+Render	Terrain.Trees.RayTracingCulling
+Render	Terrain.Heightmap.RayTracingCullingStep3
+Render	Terrain.Heightmap.RayTracingCullingStep2
+Render	Terrain.Heightmap.RayTracingCullingStep1
+Render	Terrain.Heightmap.RenderStep3
+Render	Terrain.Heightmap.RenderStep2
+Render	Terrain.Heightmap.RenderStep1
+Render	Terrain.UpdateSplatMaterials
+Render	Terrain.UpdateSplatProperties
+Render	Terrain.FlushDirty
+Render	QuadTreeBatchNode.Render
+Render	Terrain.UpdateTreeBillboardTexture
+Render	DetailInstances.Batching
+Render	Tree.FilterNonProcessedTreesJob
+Render	Tree.ComputeWindPropertiesForAllVisible
+Loading	TerrainData.AwakeFromLoad
+Render	SpeedTreeWindManager.GetEffectiveWindAndSetWindShaderProperties
+Render	SpeedTreeWindManager.UploadGfxBuffer
+Render	SpeedTreeWindManager.ClearWindParamsJob
+Render	SpeedTreeWindManager.InitializeLocalWindsJob
+Render	SpeedTreeWindManager.PrepareTreesAndWriteWindParamsJob
+Render	SpeedTreeWindManager.UpdateLocalWindInterpolation
+Render	SpeedTreeWindManager.UpdateLocalWindsJob
+Render	SpeedTreeWindManager.UpdateGlobalWindsJob
+Render	SpeedTreeWindManager.UpdateWindAndWriteWindParams
+Render	SpeedTreeWindManager.ClearWindParams
+Render	SpeedTreeWindManager.UpdateGlobalAndLocalWinds
+Render	SpeedTreeWindManager.Update
+Render	DetailMesh.InstanceGenerationJob
+Render	DetailMesh.MeshGenerationJob
+Other	Terrain.UpdateCompressedHolesTexture
+Other	Terrain.UpdateHolesTexture
+Other	Terrain.ReadbackHeightmap
+Other	Terrain.UpdateHeightmapTexture
+Other	Terrain.RecomputeInvalidPatches
+Render	Terrain.UpdateTreeBillboardTexture2
+Render	SpeedTreeWind.Advance
+Physics	Physics.TerrainCollider.CreateTreeCollidersFromPrototypeJob
+Physics	Physics.TerrainCollider.CreateTrees
+Physics	Physics.TerrainCollider.ForceRebuildCollisions
+Physics2D	Physics2D.ConvertContactPoint2DForScript
+Physics2D	Physics2D.GetRigidbodyContacts
+Physics2D	Physics2D.GetColliderContacts
+Physics2D	Physics2D.IsTouchingLayers
+Physics2D	Physics2D.IsTouching
+Physics2D	Physics2D.ClosestPoint
+Physics2D	Physics2D.ColliderDistance
+Physics2D	Physics2D.FindParticleOverlaps
+Physics2D	Physics2D.FindParticleIntersections
+Physics2D	Physics2D.GetRayIntersectionAll
+Physics2D	Physics2D.GetRayIntersection
+Physics2D	Physics2D.OverlapCollider
+Physics2D	Physics2D.OverlapBoxAll
+Physics2D	Physics2D.OverlapBox
+Physics2D	Physics2D.OverlapCircleAll
+Physics2D	Physics2D.OverlapCircle
+Physics2D	Physics2D.OverlapPointAll
+Physics2D	Physics2D.OverlapPoint
+Physics2D	Physics2D.ColliderCastAll
+Physics2D	Physics2D.ColliderCast
+Physics2D	Physics2D.CapsuleCastAll
+Physics2D	Physics2D.CapsuleCast
+Physics2D	Physics2D.BoxCastAll
+Physics2D	Physics2D.BoxCast
+Physics2D	Physics2D.CircleCastAll
+Physics2D	Physics2D.CircleCast
+Physics2D	Physics2D.RaycastAll
+Physics2D	Physics2D.Raycast
+Physics2D	Physics2D.LinecastAll
+Physics2D	Physics2D.Linecast
+Physics2D	Physics2D.CollectProfileInfo
+Physics2D	Physics2D.ApplyParticleForces
+Physics2D	Physics2D.SyncColliderTransformChanges
+Physics2D	Physics2D.SyncRigidbodyTransformChanges
+Physics2D	Physics2D.SyncTransformChanges
+Physics2D	Physics2D.ConvertCollision2DForScript
+Physics2D	Physics2D.InterpolatePoseWriting
+Physics2D	Physics2D.InterpolatePoseSorting
+Physics2D	Physics2D.InterpolatePoses
+Physics2D	Physics2D.InterpolationPosesSetup
+Physics2D	Physics2D.WriteTransforms
+Physics2D	Physics2D.Simulate
+Physics2D	LowLevelPhysics2D.DrawWorld.CompileDrawResults
+Physics2D	LowLevelPhysics2D.DrawWorld.UpdateLifetimes
+Physics2D	LowLevelPhysics2D.PhysicsWorld.PostSimulate
+Physics2D	LowLevelPhysics2D.PhysicsWorld.PreSimulate
+Physics2D	LowLevelPhysics2D.PhysicsWorld.AutoJointThresholdCallbacks
+Physics2D	LowLevelPhysics2D.PhysicsWorld.AutoTriggerCallbacks
+Physics2D	LowLevelPhysics2D.PhysicsWorld.AutoContactCallbacks
+Physics2D	LowLevelPhysics2D.PhysicsWorld.AutoBodyUpdateCallbacks
+Physics2D	LowLevelPhysics2D.PhysicsShape.PreSolveCallback
+Physics2D	LowLevelPhysics2D.PhysicsShape.FilterContactCallback
+Physics2D	LowLevelPhysics2D.PhysicsWorld.WriteTransformTweens.SetPopulate
+Physics2D	LowLevelPhysics2D.PhysicsWorld.WriteTransformTweens.Populate
+Physics2D	LowLevelPhysics2D.PhysicsWorld.WriteTransformTweens
+Physics2D	LowLevelPhysics2D.PhysicsWorld.WriteTransforms.SetPopulate
+Physics2D	LowLevelPhysics2D.PhysicsWorld.WriteTransforms.Populate
+Physics2D	LowLevelPhysics2D.PhysicsWorld.WriteTransforms
+Physics2D	LowLevelPhysics2D.PhysicsWorld.FinishTask
+Physics2D	LowLevelPhysics2D.PhysicsWorld.QueueTask
+Physics2D	LowLevelPhysics2D.PhysicsWheelJoint.Create
+Physics2D	LowLevelPhysics2D.PhysicsFixedJoint.Create
+Physics2D	LowLevelPhysics2D.PhysicsHingeJoint.Create
+Physics2D	LowLevelPhysics2D.PhysicsSliderJoint.Create
+Physics2D	LowLevelPhysics2D.PhysicsIgnoreJoint.Create
+Physics2D	LowLevelPhysics2D.PhysicsRelativeJoint.Create
+Physics2D	LowLevelPhysics2D.PhysicsDistanceJoint.Create
+Physics2D	LowLevelPhysics2D.PhysicsJoint.ownerUserData
+Physics2D	LowLevelPhysics2D.PhysicsJoint.userData
+Physics2D	LowLevelPhysics2D.PhysicsJoint.Debug.Draw
+Physics2D	LowLevelPhysics2D.PhysicsJoint.DestroyBatch
+Physics2D	LowLevelPhysics2D.PhysicsJoint.Destroy
+Physics2D	LowLevelPhysics2D.PhysicsChain.ownerUserData
+Physics2D	LowLevelPhysics2D.PhysicsChain.userData
+Physics2D	LowLevelPhysics2D.PhysicsChain.Destroy
+Physics2D	LowLevelPhysics2D.PhysicsChain.Create
+Physics2D	LowLevelPhysics2D.PhysicsShape.ownerUserData
+Physics2D	LowLevelPhysics2D.PhysicsShape.userData
+Physics2D	LowLevelPhysics2D.PhysicsShape.Debug.Draw
+Physics2D	LowLevelPhysics2D.PhysicsShape.GetTriggerVisitors
+Physics2D	LowLevelPhysics2D.PhysicsShape.GetContacts
+Physics2D	LowLevelPhysics2D.PhysicsShape.SetSegmentGeometry
+Physics2D	LowLevelPhysics2D.PhysicsShape.SetPolygonGeometry
+Physics2D	LowLevelPhysics2D.PhysicsShape.SetCapsuleGeometry
+Physics2D	LowLevelPhysics2D.PhysicsShape.SetCircleGeometry
+Physics2D	LowLevelPhysics2D.PhysicsShape.CastShape
+Physics2D	LowLevelPhysics2D.PhysicsShape.CastRay
+Physics2D	LowLevelPhysics2D.PhysicsShape.ClosestPoint
+Physics2D	LowLevelPhysics2D.PhysicsShape.OverlapPoint
+Physics2D	LowLevelPhysics2D.PhysicsShape.SetContactFilter
+Physics2D	LowLevelPhysics2D.PhysicsShape.SetDensity
+Physics2D	LowLevelPhysics2D.PhysicsShape.ReadDefinition
+Physics2D	LowLevelPhysics2D.PhysicsShape.WriteDefinition
+Physics2D	LowLevelPhysics2D.PhysicsShape.DestroyBatch
+Physics2D	LowLevelPhysics2D.PhysicsShape.Destroy
+Physics2D	LowLevelPhysics2D.PhysicsShape.CreateShapeBatch
+Physics2D	LowLevelPhysics2D.PhysicsShape.CreateChainSegment
+Physics2D	LowLevelPhysics2D.PhysicsShape.CreateSegment
+Physics2D	LowLevelPhysics2D.PhysicsShape.CreatePolygon
+Physics2D	LowLevelPhysics2D.PhysicsShape.CreateCapsule
+Physics2D	LowLevelPhysics2D.PhysicsShape.CreateCircle
+Physics2D	LowLevelPhysics2D.PolygonGeometry.CreatePolygons
+Physics2D	LowLevelPhysics2D.PolygonGeometry.Create
+Physics2D	LowLevelPhysics2D.PolygonGeometry.CreateBox
+Physics2D	LowLevelPhysics2D.PhysicsBody.transformWriteMode
+Physics2D	LowLevelPhysics2D.PhysicsBody.transformObject
+Physics2D	LowLevelPhysics2D.PhysicsBody.ownerUserData
+Physics2D	LowLevelPhysics2D.PhysicsBody.userData
+Physics2D	LowLevelPhysics2D.PhysicsBody.Debug.Draw
+Physics2D	LowLevelPhysics2D.PhysicsBody.GetContacts
+Physics2D	LowLevelPhysics2D.PhysicsBody.GetJoints
+Physics2D	LowLevelPhysics2D.PhysicsBody.GetShapes
+Physics2D	LowLevelPhysics2D.PhysicsBody.SetHitEvents
+Physics2D	LowLevelPhysics2D.PhysicsBody.SetContactEvents
+Physics2D	LowLevelPhysics2D.PhysicsBody.SetFastCollisionsAllowed
+Physics2D	LowLevelPhysics2D.PhysicsBody.SetFastRotationAllowed
+Physics2D	LowLevelPhysics2D.PhysicsBody.SetEnabled
+Physics2D	LowLevelPhysics2D.PhysicsBody.SetAwake
+Physics2D	LowLevelPhysics2D.PhysicsBody.ApplyMassFromShapes
+Physics2D	LowLevelPhysics2D.PhysicsBody.SetMassConfiguration
+Physics2D	LowLevelPhysics2D.PhysicsBody.ApplyAngularImpulse
+Physics2D	LowLevelPhysics2D.PhysicsBody.ApplyLinearImpulseToCenter
+Physics2D	LowLevelPhysics2D.PhysicsBody.ApplyLinearImpulse
+Physics2D	LowLevelPhysics2D.PhysicsBody.ApplyTorque
+Physics2D	LowLevelPhysics2D.PhysicsBody.ApplyForceToCenter
+Physics2D	LowLevelPhysics2D.PhysicsBody.ApplyForce
+Physics2D	LowLevelPhysics2D.PhysicsBody.SetAngularVelocity
+Physics2D	LowLevelPhysics2D.PhysicsBody.SetLinearVelocity
+Physics2D	LowLevelPhysics2D.PhysicsBody.SetTransformTarget
+Physics2D	LowLevelPhysics2D.PhysicsBody.SetTransform
+Physics2D	LowLevelPhysics2D.PhysicsBody.SetRotation
+Physics2D	LowLevelPhysics2D.PhysicsBody.SetPosition
+Physics2D	LowLevelPhysics2D.PhysicsBody.SetBodyType
+Physics2D	LowLevelPhysics2D.PhysicsBody.ReadDefinition
+Physics2D	LowLevelPhysics2D.PhysicsBody.WriteDefinition
+Physics2D	LowLevelPhysics2D.PhysicsBody.SetBatchTransform,
+Physics2D	LowLevelPhysics2D.PhysicsBody.SetBatchImpulse
+Physics2D	LowLevelPhysics2D.PhysicsBody.SetBatchForce
+Physics2D	LowLevelPhysics2D.PhysicsBody.SetBatchVelocity
+Physics2D	LowLevelPhysics2D.PhysicsBody.DestroyBatch
+Physics2D	LowLevelPhysics2D.PhysicsBody.Destroy
+Physics2D	LowLevelPhysics2D.PhysicsBody.CreateBatch
+Physics2D	LowLevelPhysics2D.PhysicsBody.Create
+Physics2D	LowLevelPhysics2D.PhysicsWorld.RenderWorlds
+Physics2D	LowLevelPhysics2D.PhysicsWorld.DrawTransformAxis
+Physics2D	LowLevelPhysics2D.PhysicsWorld.DrawBox
+Physics2D	LowLevelPhysics2D.PhysicsWorld.DrawLineStrip
+Physics2D	LowLevelPhysics2D.PhysicsWorld.DrawLine
+Physics2D	LowLevelPhysics2D.PhysicsWorld.DrawPoint
+Physics2D	LowLevelPhysics2D.PhysicsWorld.DrawCapsule
+Physics2D	LowLevelPhysics2D.PhysicsWorld.DrawCircle
+Physics2D	LowLevelPhysics2D.PhysicsWorld.DrawSegmentGeometry
+Physics2D	LowLevelPhysics2D.PhysicsWorld.DrawPolygonGeometry
+Physics2D	LowLevelPhysics2D.PhysicsWorld.DrawCapsuleGeometry
+Physics2D	LowLevelPhysics2D.PhysicsWorld.DrawCircleGeometry
+Physics2D	LowLevelPhysics2D.PhysicsWorld.Draw
+Physics2D	LowLevelPhysics2D.PhysicsWorld.CastMover
+Physics2D	LowLevelPhysics2D.PhysicsWorld.CastShapeProxy
+Physics2D	LowLevelPhysics2D.PhysicsWorld.CastShape
+Physics2D	LowLevelPhysics2D.PhysicsWorld.CastRay
+Physics2D	LowLevelPhysics2D.PhysicsWorld.OverlapShapeProxy
+Physics2D	LowLevelPhysics2D.PhysicsWorld.OverlapShape
+Physics2D	LowLevelPhysics2D.PhysicsWorld.OverlapAABB
+Physics2D	LowLevelPhysics2D.PhysicsWorld.TestOverlapShapeProxy
+Physics2D	LowLevelPhysics2D.PhysicsWorld.TestOverlapShape
+Physics2D	LowLevelPhysics2D.PhysicsWorld.TestOverlapAABB
+Physics2D	LowLevelPhysics2D.PhysicsWorld.Explode
+Physics2D	LowLevelPhysics2D.PhysicsWorld.GetJointThresholdCallbackTargets
+Physics2D	LowLevelPhysics2D.PhysicsWorld.GetContactCallbackTargets
+Physics2D	LowLevelPhysics2D.PhysicsWorld.GetTriggerCallbackTargets
+Physics2D	LowLevelPhysics2D.PhysicsWorld.GetBodyUpdateCallbackTargets
+Physics2D	LowLevelPhysics2D.PhysicsWorld.GetBodyUpdateUserData
+Physics2D	LowLevelPhysics2D.PhysicsWorld.Transform.WriteTweens
+Physics2D	LowLevelPhysics2D.PhysicsWorld.Simulate.StepWorld
+Physics2D	LowLevelPhysics2D.PhysicsWorld.SimulateBatch
+Physics2D	LowLevelPhysics2D.PhysicsWorld.Simulate
+Physics2D	LowLevelPhysics2D.PhysicsWorld.ReadDefinition
+Physics2D	LowLevelPhysics2D.PhysicsWorld.WriteDefinition
+Physics2D	LowLevelPhysics2D.PhysicsWorld.Destroy
+Physics2D	LowLevelPhysics2D.PhysicsWorld.Create
+Physics2D	LowLevelPhysics2D.PhysicsDestructor.Slice
+Physics2D	LowLevelPhysics2D.PhysicsDestructor.FragmentMasked
+Physics2D	LowLevelPhysics2D.PhysicsDestructor.Fragment
+Physics2D	LowLevelPhysics2D.PhysicsComposer.GetGeometryIslands
+Physics2D	LowLevelPhysics2D.PhysicsComposer.CreateChains
+Physics2D	LowLevelPhysics2D.PhysicsComposer.CreateConvexHulls
+Physics2D	LowLevelPhysics2D.PhysicsComposer.CreatePolygons
+Physics2D	LowLevelPhysics2D.PhysicsComposer.GetComposers
+Physics2D	LowLevelPhysics2D.PhysicsComposer.GetLayerHandles
+Physics2D	LowLevelPhysics2D.PhysicsComposer.GetLayerCount
+Physics2D	LowLevelPhysics2D.PhysicsComposer.ClearLayers
+Physics2D	LowLevelPhysics2D.PhysicsComposer.RemoveLayer
+Physics2D	LowLevelPhysics2D.PhysicsComposer.AddLayer
+Physics2D	LowLevelPhysics2D.PhysicsComposer.DestroyAll
+Physics2D	LowLevelPhysics2D.PhysicsComposer.Destroy
+Physics2D	LowLevelPhysics2D.PhysicsComposer.Create
+Physics2D	Physics2D.PolygonColliderPrepareShapesDecomposition
+Physics2D	Physics2D.PolygonColliderPrepareCompositePaths
+Physics2D	Physics2D.PolygonColliderPrepareShapes
+Physics2D	Physics2D.DestroyContacts
+Physics2D	Physics2D.FlagContactsForExit
+Physics2D	Physics2D.FlagContactsForRecreation
+Physics2D	Physics2D.SendCollisionContactCallbacks
+Physics2D	Physics2D.SendTriggerContactCallbacks
+Physics2D	Physics2D.SendContactCallbacks
+Physics2D	Physics2D.CompileContactCallbacksJob
+Physics2D	Physics2D.CompileContactCallbacks
+Physics2D	Physics2D.EndContact
+Physics2D	Physics2D.PostSolveContact
+Physics2D	Physics2D.PreSolveContact
+Physics2D	Physics2D.BeginContact
+Physics2D	Physics2D.Collider2D.GetShapes
+Physics2D	Physics2D.Collider2D.RecalculateContacts
+Physics2D	Physics2D.Collider2D.LayerChanged
+Physics2D	Physics2D.Collider2D.TransformParentChanged
+Physics2D	Physics2D.Collider2D.TransformChanged
+Physics2D	Physics2D.Collider2D.DestroyShapes
+Physics2D	Physics2D.Collider2D.CreateShapes
+Physics2D	Physics2D.CircleColliderPrepareShapes
+Physics2D	Physics2D.Rigidbody2D.Slide_SolveOverlap
+Physics2D	Physics2D.Rigidbody2D.Slide_FindContact
+Physics2D	Physics2D.Rigidbody2D.Slide
+Physics2D	Physics2D.Rigidbody2D.GetShapes
+Physics2D	Physics2D.Rigidbody2D.RecalculateContacts
+Physics2D	Physics2D.Rigidbody2D.LayerChanged
+Physics2D	Physics2D.JointBreakLimits
+Physics2D	Physics2D.EffectorFixedUpdate
+Physics2D	Physics2D.EdgeColliderPrepareShapes
+Physics2D	Physics2D.CustomCollider2D.ClearCustomShapes
+Physics2D	Physics2D.CustomCollider2D.DeleteCustomShapes
+Physics2D	Physics2D.CustomCollider2D.SetCustomShapesNative
+Physics2D	Physics2D.CustomCollider2D.SetCustomShapes
+Physics2D	Physics2D.CustomCollider2D.SetCustomShapesAll
+Physics2D	Physics2D.CustomCollider2D.SetCustomShapesAllNative
+Physics2D	Physics2D.CustomCollider2D.GetCustomShapesAllNative
+Physics2D	Physics2D.CustomCollider2D.GetCustomShapes
+Physics2D	Physics2D.CustomCollider2D.PrepareShapes
+Physics2D	Physics2D.CompositeColliderRemoveFromComposite
+Physics2D	Physics2D.CompositeColliderCleanupCompositePaths
+Physics2D	Physics2D.CompositeColliderAddToComposite
+Physics2D	Physics2D.CompositeColliderPrepareShapesDecomposition
+Physics2D	Physics2D.CompositeColliderPrepareShapesOutline
+Physics2D	Physics2D.CompositeColliderPrepareShapes
+Physics2D	Physics2D.CapsuleColliderPrepareShapes
+Physics2D	Physics2D.BoxColliderPrepareShapes
+Physics2D	Physics2D.RestoreBodyMoveStates
+Physics2D	Physics2D.StoreBodyMoveStates
+Physics2D	Physics2D.ClearBodyForces
+Physics2D	Physics2D.TriggerContactsFinalUpdate
+Physics2D	Physics2D.SynchronizeFixtures
+Physics2D	Physics2D.ClearIslandFlags
+Physics2D	Physics2D.FindMinimumContinuousContact
+Physics2D	Physics2D.SolveContinuousSynchronizeFixtures
+Physics2D	Physics2D.SolveContinuousTraversal
+Physics2D	Physics2D.ClearContinuousIslandFlags
+Physics2D	Physics2D.SolveContinuous
+Physics2D	Physics2D.SolveDiscreteTraversal
+Physics2D	Physics2D.SolveDiscrete
+Physics2D	Physics2D.ContactsCollide
+Physics2D	Physics2D.Step
+Physics2D	Physics2D.SolveContinuousIslandPostSolve
+Physics2D	Physics2D.SolveContinuousIslandIntegratePoses
+Physics2D	Physics2D.SolveContinuousIslandVelocityConstraints
+Physics2D	Physics2D.SolveContinuousIslandPositionConstraints
+Physics2D	Physics2D.SolveContinuousIslandReadBodyState
+Physics2D	Physics2D.SolveContinuousIsland
+Physics2D	Physics2D.SolveDiscreteIslandBodySleep
+Physics2D	Physics2D.SolveDiscreteIslandPostSolve
+Physics2D	Physics2D.SolveDiscreteIslandWritePoses
+Physics2D	Physics2D.SolveDiscreteIslandPositionConstraints
+Physics2D	Physics2D.SolveDiscreteIslandIntegratePoses
+Physics2D	Physics2D.SolveDiscreteIslandVelocityConstraints
+Physics2D	Physics2D.SolveDiscreteIslandVelocities
+Physics2D	Physics2D.SolveDiscreteIsland
+Physics2D	Physics2D.FindNewContacts
+Physics2D	Physics2D.FindMinimumContinuousContactFinalize
+Physics2D	Physics2D.FindMinimumContinuousContactJob
+Physics2D	Physics2D.FindMinimumContinuousContactTask
+Physics2D	Physics2D.SolveContinuousTraversalIslandTask
+Physics2D	Physics2D.SolveContinuousIslandTask
+Physics2D	Physics2D.ClearContinuousBodyIslandFlagsJob
+Physics2D	Physics2D.ClearContinuousContactIslandFlagsJob
+Physics2D	Physics2D.gPhysics2D_ClearContinuousIslandFlagsTask
+Physics2D	Physics2D.SolveDiscreteIslandPostSolveJob
+Physics2D	Physics2D.PrepareDiscreteIslandContactIndexJob
+Physics2D	Physics2D.InitializeVelocityJointConstraintsJob
+Physics2D	Physics2D.InitializeContactSolverJob
+Physics2D	Physics2D.ContactsCollideFinalize
+Physics2D	Physics2D.ContactsCollideJob
+Physics2D	Physics2D.ContactsCollideTask
+Physics2D	Physics2D.ClearBodyIslandFlagsJob
+Physics2D	Physics2D.ClearContactIslandFlagsJob
+Physics2D	Physics2D.ClearIslandFlagsTask
+Physics2D	Physics2D.ClearBodyForcesJob
+Physics2D	Physics2D.ClearBodyForcesTask
+Physics2D	Physics2D.WarmStartContactSolverJob
+Physics2D	Physics2D.StoreConstraintImpulsesJob
+Physics2D	Physics2D.SolveVelocityConstraintsJob
+Physics2D	Physics2D.SolvePositionConstraintsJob
+Physics2D	Physics2D.SolveDiscreteIslandWritePosesJob
+Physics2D	Physics2D.SolveDiscreteIslandVelocitiesJob
+Physics2D	Physics2D.SynchronizeContinuousFixturesMove
+Physics2D	Physics2D.SynchronizeContinuousFixturesCombineSortJob
+Physics2D	Physics2D.SynchronizeContinuousFixturesJob
+Physics2D	Physics2D.SynchronizeContinuousFixturesTask
+Physics2D	Physics2D.SolveDiscreteIslandPostSolveJob
+Physics2D	Physics2D.SolveDiscreteIslandTraversalTask
+Physics2D	Physics2D.SolveDiscreteIslandTask
+Physics2D	Physics2D.SolveContinuousIslandIntegratePositionsJob
+Physics2D	Physics2D.SolveContinuousIslandIntegratePositionsTask
+Physics2D	Physics2D.PrepareDiscreteIslandJointIndexJob
+Physics2D	Physics2D.PrepareDiscreteIslandBodyIndexJob
+Physics2D	Physics2D.InitializeVelocityConstraintsJob
+Physics2D	Physics2D.UpdateTriggerContactsFinalize
+Physics2D	Physics2D.UpdateTriggerContactsJob
+Physics2D	Physics2D.UpdateTriggerContactsTask
+Physics2D	Physics2D.SynchronizeFixturesMove
+Physics2D	Physics2D.SynchronizeFixturesCombineSortJob
+Physics2D	Physics2D.SynchronizeFixturesJob
+Physics2D	Physics2D.SynchronizeFixturesTask
+Physics2D	Physics2D.SolveDiscreteIslandIntegratePosesJob
+Physics2D	Physics2D.SolveDiscreteIslandBodySleepJob
+Physics2D	Physics2D.FindNewContactsCreate
+Physics2D	Physics2D.FindNewContactsCombineSortJob
+Physics2D	Physics2D.FindNewContactsFindJob
+Physics2D	Physics2D.FindNewContactsTask
+Render	TilemapRenderer.DistributeJobs
+Render	TilemapRenderer.CheckDirtyChunks
+Render	TilemapRenderer.ClearChunks
+Render	TilemapRenderer.PrepareSRPBatchMode
+Render	TilemapRenderer.PrepareIndividualMode
+Render	TilemapRenderer.PrepareChunkMode
+Render	TilemapRenderer.CameraBoundsCheck
+Render	TilemapRenderer.CalculateChunkCullingBounds
+Physics2D	Physics2D.TilemapColliderTileUpdate
+Physics2D	Physics2D.TilemapColliderPreparePaths
+Physics2D	Physics2D.TilemapColliderPrepareShapes
+PlayerLoop	Tilemap.CopyTileData
+PlayerLoop	Tilemap.SortRefreshPositionsJob
+PlayerLoop	Tilemap.PrepareGetAllTileData()
+PlayerLoop	Tilemap.UpdateTileAnimation()
+PlayerLoop	Tilemap.SendAndClearSyncTile()
+PlayerLoop	Tilemap.Update()
+PlayerLoop	Tilemap.RefreshAllTiles()
+PlayerLoop	Tilemap.GetSyncTiles()
+Render	TilemapRenderer.CleanupSRPBatchJob
+Render	TilemapRenderer.ExecuteSRPBatchJob
+Render	TilemapRenderer.ScheduleSRPBatch
+Render	TilemapRenderer.CleanupIndividualJob
+Render	TilemapRenderer.ExecuteIndividualJob
+Render	TilemapRenderer.CombineIndividualJob
+Render	TilemapRenderer.CountIndividualJob
+Render	TilemapRenderer.ScheduleIndividual
+Render	TilemapRenderer.Render
+Render	TilemapRenderer.GeometryJob
+Render	TilemapRenderer.DispatchJob
+Render	TilemapRenderer.BuildChunkJob
+Render	TilemapRenderer.CameraBoundsJob
+PlayerLoop	Tilemap.CopyTileAnimationData
+PlayerLoop	Tilemap.CopyTileData
+PlayerLoop	Tilemap.IndexingTileDataCombine
+PlayerLoop	Tilemap.IndexingTileData
+PlayerLoop	Tilemap.FillGetTileDataCombine
+PlayerLoop	Tilemap.FillGetTileData
+Physics2D	TilemapCollider2D.CompositeFinal
+Physics2D	TilemapCollider2D.CompositeChunkJob
+Other	SpriteShape.BuildJob.Corners
+Other	SpriteShape.BuildJob.Contour
+Other	SpriteShape.BuildJob.Heights
+Other	SpriteShape.BuildJob.Edges
+Other	SpriteShape.Builder
+Render	SpriteMask.Render
+Other	Analytics.CloseAnalyticsService
+Other	Analytics.CloseWebService
+Other	Analytics.StopSession
+Other	Analytics.PauseSession
+Other	Analytics.ResumeSession
+Other	Analytics.StartSession
+Other	Analytics.InitializeSession
+Other	Analytics.OnPlayerSessionStateChanged
+Render	Render As 2D
+Physics	Physics.ProcessPhysXConstraintBreaksJob
+Physics	Physics.ProcessPhysXTriggerPairsJob
+Physics	Physics.StorePhysXContactsJob
+Physics	Physics.SwapPhysXBuffersJob
+Physics	Physics.PreparePhysXContactBuffersJob
+Physics	Physics.CalculatePhysXContactBuffersSizeJob
+Physics	Physics.FetchPhysXResults
+Physics	PxVehicles.simulate
+Physics	PxScene.simulate
+Physics	Physics.ExtractPxGeometryData
+Physics	Physics.CreatePhysXHeightFieldSamplesJob
+Physics	Physics.CreatePhysXHeightField
+Physics	Physics.BakePhysXCollisionMeshData
+Other	PerformanceReporting.Initialize
+Particles	ParticleSystem.RotationByVelocityModule
+Particles	ParticleSystem.SizeOverVelocityModule
+Particles	ParticleSystem.ForceModule
+Particles	ParticleSystem.ColorOverLifetimeModule
+Particles	ParticleSystem.RotationOverLifetimeModule
+Particles	ParticleSystem.CollisionModule
+Particles	ParticleSystem.ClampVelocityModule
+Particles	ParticleSystem.SizeOverLifetimeModule
+Particles	ParticleSystem.LifetimeByEmitterSpeedModule
+Particles	ParticleSystem.CustomDataModule
+Particles	ParticleSystem.TriggerModule
+Particles	ParticleSystem.TrailModule
+Particles	ParticleSystem.InheritVelocityModule
+Particles	ParticleSystem.LightsModule
+Particles	ParticleSystem.ColorByVelocityModule
+Render	ParticleSystem.Draw
+Render	ParticleSystem.DrawSystem
+Particles	ParticleSystem.Sort
+Particles	ParticleSystem.WaitForPreviousRenderingToFinish
+Particles	ParticleSystem.UpdateJob
+Particles	ParticleSystem.EndUpdateAll
+Particles	ParticleSystem.Update2
+Particles	ParticleSystem.Simulate
+Particles	ParticleSystem.Update
+Particles	ParticleSystem.ExternalForcesModule
+Particles	ParticleSystem.NoisePreviewJob
+Particles	ParticleSystem.NoiseJob
+Particles	ParticleSystem.NoiseModule
+Particles	ParticleSystem.ShapeModule
+Particles	ParticleSystem.TextureSheetModule
+Particles	ParticleSystem.VelocityOverLifetimeModule
+Particles	ParticleSystem.TrailGeometryJob
+Particles	ParticleSystem.InstancedMeshJob
+Particles	ParticleSystem.GeometryJob
+Particles	ParticleSystem.ScheduleGeometryJobs
+Particles	ParticleSystem.WaitForPreMapping
+Loading	Insights.Initialize
+Other	Sort BuildCurveKeys
+Render	MeshSkinning.CalculateSkinningMatrices
+Animation	CollectTargetObjects
+Animation	Animation.Deactivate [Triggers RebuildInternalState]
+Animation	Animation.Clone [Triggers RebuildInternalState]
+Animation	Animation.RemoveClip [Triggers RebuildInternalState]
+Animation	Animation.AddClip [Triggers RebuildInternalState]
+Animation	Animation.DestroyAnimationClip [Triggers RebuildInternalState]
+Animation	Animation.Sample
+Animation	Animation.Update
+Animation	Animation.RebuildInternalState
+Animation	Animator.ProcessAnimations
+Animation	Animator.ProcessGraph
+Animation	Animation.ModifyAnimationClip [Triggers RebuildInternalState]
+Animation	Animation.RemoveMixingTransform [Triggers RebuildInternalState]
+Animation	Animation.AddMixingTransform [Triggers RebuildInternalState]
+Director	Director.AnimatedProperty
+Animation	RemoveUnnecessaryTransforms
+Animation	DeoptimizeTransformHierarchy
+Animation	OptimizeTransformHierarchy
+Animation	Animator.PostProcessGraphChanges
+Animation	Animator.Rebind
+Animation	Animator.ApplyOnAnimatorMove
+Animation	Animator.ApplyBuiltinRootMotion
+Animation	Animator.FireStateMachineBehaviours
+Animation	Animator.FireAnimationEvents
+Animation	Animator.PrepareAnimationEvents
+Animation	Animator.WriteProperties
+Animation	Animator.WriteTransforms
+Animation	Animator.EvaluateTwistBone
+Animation	Animator.EvaluateIK
+Animation	Animator.EvaluateRetargeter
+Animation	Animator.SetupControllerDataSet
+Animation	Animator.SetupAvatarDataSet
+Animation	Animator.Initialize
+Animation	Animators.SortWriteJob
+Animation	Animators.WriteJob
+Animation	Animators.IKAndTwistBoneJob
+Animation	Animators.RetargeterJob
+Animation	Animators.ProcessAnimationsJob
+Animation	Animators.ProcessGraphJob
+Animation	Animators.PrepareSecondPass
+Animation	Animators.PrepareFirstPass
+Animation	Animators.WriteProperties
+Animation	Animators.FireAnimationEventsAndBehaviours
+Animation	Animators.ApplyOnAnimatorMove
+Animation	Animators.Update
+Animation	AvatarBuilder.BuildAvatar
+Animation	GameObject.SampleAnimation
+Animation	CopyAnimation
+Animation	ClipAnimation
+Animation	SortConstraintsByDependencies
+Animation	ConstraintManager::Update::JobSetup
+Animation	ConstraintManager::Update
+Animation	AnimationClipPlayable.EvaluateClip
+Animation	AnimatorControllerPlayable.PrepareFrame
+Animation	AnimationScriptPlayable.ProcessAnimation
+Animation	AnimationScriptPlayable.ProcessRootMotion
+Animation	GenerateMuscleClip
+Animation	ConstraintJob::ComputeConstraints
+Animation	ConstraintComponentData::ConstraintComponentData
+Animation	ComputeNormalizedSourceWeights
+Director	PlayableSystemsTypeManager.ProcessFrameDataPlayableOutputs
+Director	PlayableDirector.BindTargetsToPlayableOutputs
+Director	PlayableDirector.DestroyGraph
+Director	PlayableDirector.InstantiateGraph
+Director	PlayableDirector.RebuildGraph
+Audio Job	DSPGraph.RootProcess
+Audio Job	DSPGraph.Cleanup
+Audio Job	DSPGraph.ClearUnusedMixInputs
+Audio Job	DSPGraph.AddMixInput
+Audio Job	DSPGraph.AddInterpolateMixInput
+Audio Job	DSPGraph.MixInputs
+Audio Job	DSPGraph.SetupSampleProviders
+Audio Job	DSPGraph.SetupPortsReuse
+Audio Job	DSPGraph.SetupPorts
+Audio Job	DSPGraph.ClearPortBuffers
+Audio Job	DSPGraph.SetupParameters.Interpolate
+Audio	DSPGraph.SetupParameters
+Audio Job	DSPGraph.NoopJob
+Audio Job	DSPGraph.Prepare
+Audio Job	DSPGraph.Alloc
+Audio Job	DSPGraph.Job
+Audio Update Job	DSPGraph.UpdateJob
+Audio Job	DSPGraph.JobBatchSubmit
+Audio	DSPGraph.EndMix
+Audio	DSPGraph.BeginMix
+Other	CrashReporter.RegisterLogCallback
+Loading	ContentLoad.WaitForCompletion
+Loading	ContentLoad.Integrate
+Loading	ContentLoad.IntegrateTimeSliced
+Loading	ContentLoadFrontend.IntegrateUpdate
+Loading	ContentLoad.AwakeFromLoad
+Loading	ContentLoad.AddToIntegrateQueue
+Loading	ContentLoad.ReadObject
+Loading	ContentLoad.ProcessObject
+Loading	ContentLoad.ReadObjects
+Loading	ContentLoad.ProduceObjects
+Loading	ContentLoad.GetProduceData
+Loading	ContentLoad.AllocateInstanceIDs
+Loading	ContentLoad.InitializeSerializedFile
+Physics	ClothScene.SolverChunkJob
+Physics	ClothScene.ReadbackJob
+Physics	ClothScene.SkinningJob
+Physics	ClothScene.Update
+Render	ClothManager.UploadSimulatedSkinData
+Physics	ClothManager.LateUpdate
+Ai	Components.NavMeshAgent.SendMessage
+Ai	Components.NavMeshAgent.Transform
+Ai	SynchronizeAgentTransformsToSimulation
+Ai	SynchronizeSimulationToAgentTransforms
+Ai	NavMeshManager.UnloadData
+Ai	NavMeshManager.LoadData
+Ai	NavMeshManager.SyncTileIndices
+Ai	Components.OffMeshLink.Position
+Ai	Components.NavMeshObstacle.Transform
+Ai	Components.NavMeshAgent.State
+Ai	NavMeshManager.NotifyNavMeshCleanup
+Ai	NavMeshManager.NotifyNavMeshAdded
+Ai	NavMeshManager
+Ai	NavMesh.GenerateHeightMesh
+Ai	NavMesh.DestroyTempMesh
+Ai	NavMesh.Recast.Free
+Ai	NavMesh.Recast.Alloc
+Ai	NavMesh.Integrate.UpdateSurface
+Ai	NavMesh.Integrate.UpdateTiles
+Ai	NavMesh.Integrate.RemoveTiles
+Ai	NavMesh.Integrate
+Ai	NavMesh.ReleaseSharedMesh
+Ai	NavMesh.DebugDraw
+Ai	NavMesh.AcquireSharedMesh
+Ai	NavMesh.HashSource
+Ai	NavMesh.HashTileAggregate
+Ai	NavMesh.HashTile
+Ai	NavMesh.RasterizeModifierBox
+Ai	NavMesh.RasterizeAABox
+Ai	NavMesh.Rasterize
+Ai	NavMesh.TriangulateSource
+Ai	NavMesh.MeshTriangles
+Ai	NavMesh.ExtractTerrainMesh
+Ai	NavMesh.TileMeshAggregate
+Ai	NavMesh.TileMesh
+Ai	NavMesh.CreateData
+Ai	NavMesh.CombineTiles
+Ai	NavMesh.UpdateNavMeshData
+Ai	NavMesh.BuildNavMeshData
+Ai	NavMesh.Recast.RasterizeTriangles
+Ai	NavMesh.Recast.FilterWalkable
+Ai	NavMesh.Recast.FilterBorder
+Ai	NavMesh.Recast.ErodeArea
+Ai	NavMesh.Recast.BuildCompactHeightfield
+Ai	NavMesh.Recast.BuildRegionsFilter
+Ai	NavMesh.Recast.BuildRegions
+Ai	NavMesh.Recast.BuildContours
+Ai	NavMesh.Recast.MergePolyMeshDetail
+Ai	NavMesh.Recast.BuildPolyMeshDetail
+Ai	NavMesh.Recast.BuildPolyMesh
+Ai	TransformRenderers
+Ai	TransformColliders
+Ai	Terrrains
+Ai	Colliders
+Ai	Renderers
+Ai	CollectSources
+Ai	Crowd.HeightMesh
+Ai	Crowd.OffMeshLinkMovement
+Ai	Crowd.OffMeshLinkTrigger
+Ai	Crowd.Steering
+Ai	Crowd.Integrate
+Ai	Crowd.Avoidance
+Ai	Crowd.Collision
+Ai	Crowd.Movement
+Ai	Crowd.RepathTrigger
+Ai	Crowd.ValidatePath
+Ai	Crowd.Corners
+Ai	Crowd.Proximity.Collect
+Ai	Crowd.PathOptimization
+Ai	Crowd.Pathfinding
+Ai	Crowd.Proximity.Insert
+Ai	NavMesh.ConnectOffMeshConnection
+Ai	NavMesh.RemoveTile
+Ai	NavMesh.AddTile
+Ai	DynamicMesh.ClipDetailMesh
+Ai	DynamicMesh.WriteDetailMesh
+Ai	DynamicMesh.DynamicMeshToTile
+Ai	DynamicMesh.TileToDynamicMesh
+Ai	Carving.BuildBVTree
+Ai	Carving.ProjectVertices
+Ai	Carving.ConvexHulls
+Ai	Carving.ApplyResults
+Ai	Carving.Clipping
+Ai	Carving.Prepare
+Ai	DynamicMesh.Create
+Ai	DynamicMesh.ClipPolys
+Ai	DynamicMesh.FindNeighbors
+Ai	NavMesh.GenerateOffMeshLinks
+Memory	System Used Memory
+Memory	System Total Used Memory
+Memory	App Resident Memory
+Memory	App Committed Memory
+Memory	Total Used Memory
+Memory	Total Reserved Memory
+Memory	GC Used Memory
+Memory	GC Reserved Memory
+Memory	Profiler Used Memory
+Memory	Profiler Reserved Memory
+Memory	Audio Used Memory
+Memory	Audio Reserved Memory
+Memory	Video Used Memory
+Memory	Video Reserved Memory
+Render	Render Textures Count
+Render	Render Textures Bytes
+Memory	Asset Count
+Memory	Scene Object Count
+Memory	Game Object Count
+Memory	GC Allocation In Frame Count
+Memory	GC Allocated In Frame
+Memory	Gfx Used Memory
+Memory	Gfx Reserved Memory
+Memory	Texture Memory
+Memory	Texture Count
+Memory	Mesh Memory
+Memory	Mesh Count
+Memory	Material Memory
+Memory	Material Count
+Memory	AnimationClip Memory
+Memory	AnimationClip Count
+Memory	AudioClip Memory
+Memory	AudioClip Count
+Memory	Object Count
+Lighting	Global Illumination Support
+FileIO	File Seeks
+FileIO	Files Opened
+FileIO	Files Closed
+FileIO	File Bytes Written
+FileIO	File Bytes Read
+FileIO	Reads in Flight
+FileIO	File Handles Open
+FileIO	File Reads Started
+FileIO	File Reads Finished
+Loading	Other Reads
+Loading	Texture Reads
+Loading	Virtual Texture Reads
+Loading	Mesh Reads
+Loading	Audio Reads
+Loading	Scripting Reads
+Loading	Entities Reads
+PlayerLoop	loadedScriptingRuntime.Invoke
+Virtual Texturing	Required Tiles
+Virtual Texturing	Atlases
+Virtual Texturing	Total CPU Cache Size
+Virtual Texturing	Total GPU Cache Size
+Virtual Texturing	Missing Disk Data
+Virtual Texturing	Read From Disk
+Virtual Texturing	Max Cache Mip Bias
+Virtual Texturing	Max Cache Demand
+Virtual Texturing	Missing Streaming Tiles
+Physics2D	Total Bodies
+Physics2D	Awake Bodies
+Physics2D	Asleep Bodies
+Physics2D	Dynamic Bodies
+Physics2D	Kinematic Bodies
+Physics2D	Static Bodies
+Physics2D	Discrete Bodies
+Physics2D	Continuous Bodies
+Physics2D	Total Shapes
+Physics2D	Awake Shapes
+Physics2D	Asleep Shapes
+Physics2D	Dynamic Shapes
+Physics2D	Kinematic Shapes
+Physics2D	Static Shapes
+Physics2D	Total Contacts
+Physics2D	Added Contacts
+Physics2D	Removed Contacts
+Physics2D	Broadphase Updates
+Physics2D	Broadphase Pairs
+Physics2D	Total Callbacks
+Physics2D	Collision Enter
+Physics2D	Collision Stay
+Physics2D	Collision Exit
+Physics2D	Trigger Enter
+Physics2D	Trigger Stay
+Physics2D	Trigger Exit
+Physics2D	Total Queries
+Physics2D	Raycast Queries
+Physics2D	Shapecast Queries
+Physics2D	Overlap Queries
+Physics2D	IsTouching Queries
+Physics2D	GetContacts Queries
+Physics2D	Particle Queries
+Physics2D	Total Transform Sync Calls
+Physics2D	Transform Sync Bodies
+Physics2D	Transform Sync Colliders
+Physics2D	Transform Parent Sync Bodies
+Physics2D	Transform Parent Sync Colliders
+Physics2D	Solver World Count
+Physics2D	Solver Simulation Count
+Physics2D	Solver Discrete Islands
+Physics2D	Solver Continuous Islands
+Physics2D	Total Joints
+Memory	Physics Used Memory (2D)
+Memory	Physics Used Memory
+Physics	Active Dynamic Bodies
+Physics	Active Kinematic Bodies
+Physics	Static Colliders
+Physics	Dynamic Bodies
+Physics	Articulation Bodies
+Physics	Active Constraints
+Physics	Overlaps
+Physics	Discreet Overlaps
+Physics	Continuous Overlaps
+Physics	Modified Overlaps
+Physics	Trigger Overlaps
+Physics	Colliders Synced
+Physics	Rigidbodies Synced
+Physics	Physics Queries
+Physics	Broadphase Adds/Removes
+Physics	Broadphase Adds
+Physics	Broadphase Removes
+Physics	Narrowphase Touches
+Physics	Narrowphase New Touches
+Physics	Narrowphase Lost Touches
+PlayerLoop	initializedPreloadedPlugins.Invoke
+PlayerLoop	PreloadPlugins.Initialize
+PlayerLoop	beforeInitializeEngineGraphics.Invoke
+PlayerLoop	XRPreInit.Initialize
+PlayerLoop	Subsystems.Initialize
+PlayerLoop	VR.BeforeInitializeEngineGraphics
+Render	Standard Instances Count
+Render	Standard Indirect Instances Count
+Render	Standard Instanced Instances Count
+Render	SRP Batcher Instances Count
+Render	BRG Instances Count
+Render	BRG Indirect Instances Count
+Render	Null Geometry Instances Count
+Render	Null Geometry Indirect Instances Count
+Render	Standard Draw Calls Count
+Render	Standard Indirect Draw Calls Count
+Render	Standard Instanced Draw Calls Count
+Render	SRP Batcher Draw Calls Count
+Render	BRG Draw Calls Count
+Render	BRG Indirect Draw Calls Count
+Render	Null Geometry Draw Calls Count
+Render	Null Geometry Indirect Draw Calls Count
+Render	Triangles Count
+Render	Vertices Count
+Render	SetPass Calls Count
+Render	Shadow Casters Count
+Render	Visible Skinned Meshes Count
+Render	Render Textures Changes Count
+Render	Used Buffers Count
+Render	Used Buffers Bytes
+Render	Vertex Buffer Upload In Frame Count
+Render	Vertex Buffer Upload In Frame Bytes
+Render	Index Buffer Upload In Frame Count
+Render	Index Buffer Upload In Frame Bytes
+Render	Video Memory Bytes
+Render	Dynamic Batches Count
+Render	Dynamic Batched Draw Calls Count
+Render	Dynamic Batched Triangles Count
+Render	Dynamic Batched Vertices Count
+Render	Static Batches Count
+Render	Static Batched Draw Calls Count
+Render	Static Batched Triangles Count
+Render	Static Batched Vertices Count
+Render	Instanced Batches Count
+Render	Instanced Batched Draw Calls Count
+Render	Instanced Batched Triangles Count
+Render	Instanced Batched Vertices Count
+Render	Used Textures Count
+Render	Used Textures Bytes
+Render	Dynamic Batching Time
+Render	CPU Total Frame Time
+Render	CPU Main Thread Frame Time
+Render	CPU Render Thread Frame Time
+Render	GPU Frame Time
+PlayerLoop	pluginGraphicsDeviceEvent.Invoke
+PlayerLoop	initializedGraphicsCaps.Invoke
+PlayerLoop	initializedBuiltinResources.Invoke
+PlayerLoop	initializedEngineGraphics.Invoke
+PlayerLoop	TrailRenderer.OnGfxInitialized
+PlayerLoop	LineRenderer.OnGfxInitialized
+PlayerLoop	ParticleSystem.OnGfxInitialized
+PlayerLoop	SpriteRenderer.OnGfxInitialized
+PlayerLoop	TileMap.OnGfxInitialized
+PlayerLoop	SpriteShape.OnGfxInitialized
+PlayerLoop	audioSystemStartedUp.Invoke
+PlayerLoop	onBeforeAssemblyReload.Invoke
+Audio	Flush DSP connections
+Audio	MasterDSP
+PlayerLoop	registerTransferFunctionScriptingTraits.Invoke
+PlayerLoop	didReloadMonoDomain.Invoke
+PlayerLoop	ScriptingProfiler.LookupIgnoreAttributeClass
+PlayerLoop	Input.ResetTime
+PlayerLoop	createMonoScriptCache.Invoke
+Scripts	InputActionMap.ResolveBindings
+Scripts	InputAction.Enable
+Scripts	InputAction.Disable
+PlayerLoop	doneInitializingEngineGraphics.Invoke
+Scripts	InputSystem.Reset
+Scripts	InputUpdate
+Scripts	InputSystem.TryFindMatchingControlLayout
+Scripts	InputSystem.AddDevice
+Scripts	InputManager.RestoreDevicesAfterDomainReload
+Scripts	InputManager.RegisterCustomTypes
+Scripts	InputSystem.onBeforeUpdate
+Scripts	InputSystem.onAfterUpdate
+Scripts	InputSystem.onSettingsChange
+Scripts	InputSystem.onDeviceSettingsChange
+Scripts	InputSystem.onEvent
+Scripts	InputSystem.onLayoutChange
+Scripts	InpustSystem.onDeviceChange
+Scripts	InpustSystem.onActionsChange
+Scripts	Touchscreen.OnNextUpdate
+Scripts	TouchAllocate
+Scripts	InitialActionStateCheck
+Scripts	InputActionResolveConflict
+Scripts	InputActionCallback
+Scripts	InpustSystem.onActionChange
+Managed Jobs	CollectionHelper:DummyJob
+Burst Jobs	CollectionHelper:DummyJob (Burst)
+Managed Jobs	CollectionHelper:DummyJob (Cleanup)
+Managed Jobs	NativeBitArrayDisposeJob
+Burst Jobs	NativeBitArrayDisposeJob (Burst)
+Managed Jobs	NativeBitArrayDisposeJob (Cleanup)
+Managed Jobs	NativeHashMapDisposeJob
+Burst Jobs	NativeHashMapDisposeJob (Burst)
+Managed Jobs	NativeHashMapDisposeJob (Cleanup)
+Managed Jobs	NativeListDisposeJob
+Burst Jobs	NativeListDisposeJob (Burst)
+Managed Jobs	NativeListDisposeJob (Cleanup)
+Managed Jobs	NativeQueueDisposeJob
+Burst Jobs	NativeQueueDisposeJob (Burst)
+Managed Jobs	NativeQueueDisposeJob (Cleanup)
+Managed Jobs	NativeReferenceDisposeJob
+Burst Jobs	NativeReferenceDisposeJob (Burst)
+Managed Jobs	NativeReferenceDisposeJob (Cleanup)
+Managed Jobs	NativeRingQueueDisposeJob
+Burst Jobs	NativeRingQueueDisposeJob (Burst)
+Managed Jobs	NativeRingQueueDisposeJob (Cleanup)
+Managed Jobs	NativeStream:ConstructJobList
+Burst Jobs	NativeStream:ConstructJobList (Burst)
+Managed Jobs	NativeStream:ConstructJobList (Cleanup)
+Managed Jobs	NativeStream:ConstructJobArray
+Burst Jobs	NativeStream:ConstructJobArray (Burst)
+Managed Jobs	NativeStream:ConstructJobArray (Cleanup)
+Managed Jobs	NativeStream:ConstructJob
+Burst Jobs	NativeStream:ConstructJob (Burst)
+Managed Jobs	NativeStream:ConstructJob (Cleanup)
+Managed Jobs	NativeStreamDisposeJob
+Burst Jobs	NativeStreamDisposeJob (Burst)
+Managed Jobs	NativeStreamDisposeJob (Cleanup)
+Managed Jobs	NativeTextDisposeJob
+Burst Jobs	NativeTextDisposeJob (Burst)
+Managed Jobs	NativeTextDisposeJob (Cleanup)
+Managed Jobs	UnsafeQueueDisposeJob
+Burst Jobs	UnsafeQueueDisposeJob (Burst)
+Managed Jobs	UnsafeQueueDisposeJob (Cleanup)
+Managed Jobs	UnsafeDisposeJob
+Burst Jobs	UnsafeDisposeJob (Burst)
+Managed Jobs	UnsafeDisposeJob (Cleanup)
+Managed Jobs	UnsafeParallelHashMapDataDisposeJob
+Burst Jobs	UnsafeParallelHashMapDataDisposeJob (Burst)
+Managed Jobs	UnsafeParallelHashMapDataDisposeJob (Cleanup)
+Managed Jobs	UnsafeParallelHashMapDisposeJob
+Burst Jobs	UnsafeParallelHashMapDisposeJob (Burst)
+Managed Jobs	UnsafeParallelHashMapDisposeJob (Cleanup)
+Managed Jobs	UnsafeStream:DisposeJob
+Burst Jobs	UnsafeStream:DisposeJob (Burst)
+Managed Jobs	UnsafeStream:DisposeJob (Cleanup)
+Managed Jobs	UnsafeStream:ConstructJobList
+Burst Jobs	UnsafeStream:ConstructJobList (Burst)
+Managed Jobs	UnsafeStream:ConstructJobList (Cleanup)
+Managed Jobs	UnsafeStream:ConstructJob
+Burst Jobs	UnsafeStream:ConstructJob (Burst)
+Managed Jobs	UnsafeStream:ConstructJob (Cleanup)
+Managed Jobs	ParallelChartIdentification:MeshChartIdentificationJob
+Burst Jobs	ParallelChartIdentification:MeshChartIdentificationJob (Burst)
+Managed Jobs	ParallelChartIdentification:MeshChartIdentificationJob (Cleanup)
+Managed Jobs	GPUResidentDrawer:FindRenderersFromMaterialOrMeshJob
+Burst Jobs	GPUResidentDrawer:FindRenderersFromMaterialOrMeshJob (Burst)
+Managed Jobs	GPUResidentDrawer:FindRenderersFromMaterialOrMeshJob (Cleanup)
+Managed Jobs	AnimateCrossFadeJob
+Burst Jobs	AnimateCrossFadeJob (Burst)
+Managed Jobs	AnimateCrossFadeJob (Cleanup)
+Managed Jobs	CullingJob
+Burst Jobs	CullingJob (Burst)
+Managed Jobs	CullingJob (Cleanup)
+Managed Jobs	AllocateBinsPerBatch
+Burst Jobs	AllocateBinsPerBatch (Burst)
+Managed Jobs	AllocateBinsPerBatch (Cleanup)
+Managed Jobs	PrefixSumDrawsAndInstances
+Burst Jobs	PrefixSumDrawsAndInstances (Burst)
+Managed Jobs	PrefixSumDrawsAndInstances (Cleanup)
+Managed Jobs	DrawCommandOutputPerBatch
+Burst Jobs	DrawCommandOutputPerBatch (Burst)
+Managed Jobs	DrawCommandOutputPerBatch (Cleanup)
+Managed Jobs	CompactVisibilityMasksJob
+Burst Jobs	CompactVisibilityMasksJob (Burst)
+Managed Jobs	CompactVisibilityMasksJob (Cleanup)
+Managed Jobs	PrefixSumDrawInstancesJob
+Burst Jobs	PrefixSumDrawInstancesJob (Burst)
+Managed Jobs	PrefixSumDrawInstancesJob (Cleanup)
+Managed Jobs	BuildDrawListsJob
+Burst Jobs	BuildDrawListsJob (Burst)
+Managed Jobs	BuildDrawListsJob (Cleanup)
+Managed Jobs	FindDrawInstancesJob
+Burst Jobs	FindDrawInstancesJob (Burst)
+Managed Jobs	FindDrawInstancesJob (Cleanup)
+Managed Jobs	FindMaterialDrawInstancesJob
+Burst Jobs	FindMaterialDrawInstancesJob (Burst)
+Managed Jobs	FindMaterialDrawInstancesJob (Cleanup)
+Managed Jobs	FindNonRegisteredMeshesJob
+Burst Jobs	FindNonRegisteredMeshesJob (Burst)
+Managed Jobs	FindNonRegisteredMeshesJob (Cleanup)
+Managed Jobs	FindNonRegisteredMaterialsJob
+Burst Jobs	FindNonRegisteredMaterialsJob (Burst)
+Managed Jobs	FindNonRegisteredMaterialsJob (Cleanup)
+Managed Jobs	RegisterNewMeshesJob
+Burst Jobs	RegisterNewMeshesJob (Burst)
+Managed Jobs	RegisterNewMeshesJob (Cleanup)
+Managed Jobs	RegisterNewMaterialsJob
+Burst Jobs	RegisterNewMaterialsJob (Burst)
+Managed Jobs	RegisterNewMaterialsJob (Cleanup)
+Managed Jobs	UpdatePackedMaterialDataCacheJob
+Burst Jobs	UpdatePackedMaterialDataCacheJob (Burst)
+Managed Jobs	UpdatePackedMaterialDataCacheJob (Cleanup)
+Managed Jobs	GPUInstanceDataBuffer:ConvertCPUInstancesToGPUInstancesJob
+Burst Jobs	GPUInstanceDataBuffer:ConvertCPUInstancesToGPUInstancesJob (Burst)
+Managed Jobs	GPUInstanceDataBuffer:ConvertCPUInstancesToGPUInstancesJob (Cleanup)
+Managed Jobs	GPUInstanceDataBufferUploader:WriteInstanceDataParameterJob
+Burst Jobs	GPUInstanceDataBufferUploader:WriteInstanceDataParameterJob (Burst)
+Managed Jobs	GPUInstanceDataBufferUploader:WriteInstanceDataParameterJob (Cleanup)
+Managed Jobs	InstanceDataSystem:QueryRendererGroupInstancesCountJob
+Burst Jobs	InstanceDataSystem:QueryRendererGroupInstancesCountJob (Burst)
+Managed Jobs	InstanceDataSystem:QueryRendererGroupInstancesCountJob (Cleanup)
+Managed Jobs	InstanceDataSystem:ComputeInstancesOffsetAndResizeInstancesArrayJob
+Burst Jobs	InstanceDataSystem:ComputeInstancesOffsetAndResizeInstancesArrayJob (Burst)
+Managed Jobs	InstanceDataSystem:ComputeInstancesOffsetAndResizeInstancesArrayJob (Cleanup)
+Managed Jobs	InstanceDataSystem:QueryRendererGroupInstancesJob
+Burst Jobs	InstanceDataSystem:QueryRendererGroupInstancesJob (Burst)
+Managed Jobs	InstanceDataSystem:QueryRendererGroupInstancesJob (Cleanup)
+Managed Jobs	InstanceDataSystem:QueryRendererGroupInstancesMultiJob
+Burst Jobs	InstanceDataSystem:QueryRendererGroupInstancesMultiJob (Burst)
+Managed Jobs	InstanceDataSystem:QueryRendererGroupInstancesMultiJob (Cleanup)
+Managed Jobs	InstanceDataSystem:QuerySortedMeshInstancesJob
+Burst Jobs	InstanceDataSystem:QuerySortedMeshInstancesJob (Burst)
+Managed Jobs	InstanceDataSystem:QuerySortedMeshInstancesJob (Cleanup)
+Managed Jobs	InstanceDataSystem:CalculateInterpolatedLightAndOcclusionProbesBatchJob
+Burst Jobs	InstanceDataSystem:CalculateInterpolatedLightAndOcclusionProbesBatchJob (Burst)
+Managed Jobs	InstanceDataSystem:CalculateInterpolatedLightAndOcclusionProbesBatchJob (Cleanup)
+Managed Jobs	InstanceDataSystem:ScatterTetrahedronCacheIndicesJob
+Burst Jobs	InstanceDataSystem:ScatterTetrahedronCacheIndicesJob (Burst)
+Managed Jobs	InstanceDataSystem:ScatterTetrahedronCacheIndicesJob (Cleanup)
+Managed Jobs	InstanceDataSystem:TransformUpdateJob
+Burst Jobs	InstanceDataSystem:TransformUpdateJob (Burst)
+Managed Jobs	InstanceDataSystem:TransformUpdateJob (Cleanup)
+Managed Jobs	InstanceDataSystem:MotionUpdateJob
+Burst Jobs	InstanceDataSystem:MotionUpdateJob (Burst)
+Managed Jobs	InstanceDataSystem:MotionUpdateJob (Cleanup)
+Managed Jobs	InstanceDataSystem:ProbesUpdateJob
+Burst Jobs	InstanceDataSystem:ProbesUpdateJob (Burst)
+Managed Jobs	InstanceDataSystem:ProbesUpdateJob (Cleanup)
+Managed Jobs	InstanceDataSystem:UpdateRendererInstancesJob
+Burst Jobs	InstanceDataSystem:UpdateRendererInstancesJob (Burst)
+Managed Jobs	InstanceDataSystem:UpdateRendererInstancesJob (Cleanup)
+Managed Jobs	InstanceDataSystem:CollectInstancesLODGroupsAndMasksJob
+Burst Jobs	InstanceDataSystem:CollectInstancesLODGroupsAndMasksJob (Burst)
+Managed Jobs	InstanceDataSystem:CollectInstancesLODGroupsAndMasksJob (Cleanup)
+Managed Jobs	InstanceDataSystem:GetVisibleNonProcessedTreeInstancesJob
+Burst Jobs	InstanceDataSystem:GetVisibleNonProcessedTreeInstancesJob (Burst)
+Managed Jobs	InstanceDataSystem:GetVisibleNonProcessedTreeInstancesJob (Cleanup)
+Managed Jobs	InstanceDataSystem:UpdateCompactedInstanceVisibilityJob
+Burst Jobs	InstanceDataSystem:UpdateCompactedInstanceVisibilityJob (Burst)
+Managed Jobs	InstanceDataSystem:UpdateCompactedInstanceVisibilityJob (Cleanup)
+Managed Jobs	UpdateLODGroupTransformJob
+Burst Jobs	UpdateLODGroupTransformJob (Burst)
+Managed Jobs	UpdateLODGroupTransformJob (Cleanup)
+Managed Jobs	UpdateLODGroupDataJob
+Burst Jobs	UpdateLODGroupDataJob (Burst)
+Managed Jobs	UpdateLODGroupDataJob (Cleanup)
+Managed Jobs	ParallelSortExtensions:RadixSortBucketCountJob
+Burst Jobs	ParallelSortExtensions:RadixSortBucketCountJob (Burst)
+Managed Jobs	ParallelSortExtensions:RadixSortBucketCountJob (Cleanup)
+Managed Jobs	ParallelSortExtensions:RadixSortBatchPrefixSumJob
+Burst Jobs	ParallelSortExtensions:RadixSortBatchPrefixSumJob (Burst)
+Managed Jobs	ParallelSortExtensions:RadixSortBatchPrefixSumJob (Cleanup)
+Managed Jobs	ParallelSortExtensions:RadixSortPrefixSumJob
+Burst Jobs	ParallelSortExtensions:RadixSortPrefixSumJob (Burst)
+Managed Jobs	ParallelSortExtensions:RadixSortPrefixSumJob (Cleanup)
+Managed Jobs	ParallelSortExtensions:RadixSortBucketSortJob
+Burst Jobs	ParallelSortExtensions:RadixSortBucketSortJob (Burst)
+Managed Jobs	ParallelSortExtensions:RadixSortBucketSortJob (Cleanup)
+PlayerLoop	SpriteMask.OnInitializeGraphics
+Managed Jobs	ComputeTerrainMeshJob
+Burst Jobs	ComputeTerrainMeshJob (Burst)
+Managed Jobs	ComputeTerrainMeshJob (Cleanup)
+PlayerLoop	OnInitializeGraphics
+PlayerLoop	screenResolutionChanged.Invoke
+PlayerLoop	playerLoadFirstSceneStart.Invoke
+PlayerLoop	afterCreateScene.Invoke
+PlayerLoop	didChangeActiveScene.Invoke
+PlayerLoop	playerLoadFirstScenePreAwake.Invoke
+Managed Jobs	NativeArrayDisposeJob
+Burst Jobs	NativeArrayDisposeJob (Burst)
+Managed Jobs	NativeArrayDisposeJob (Cleanup)
+Scripts	InitializeUIElementsManaged
+PlayerLoop	VR.PlayerLoadFirstScenePreAwake
+Scripts	XR Occlusion Mesh
+Scripts	Inl_XR Occlusion Mesh
+Scripts	XR Visible Mesh
+Scripts	Inl_XR Visible Mesh
+PlayerLoop	Graphics.WarmupPreloadedShaders
+PlayerLoop	sceneLoadStart.Invoke
+PlayerLoop	preloadManagerLoop.Invoke
+Scripts	TMP.ReadFontAssetDefinition
+Scripts	TMP.AddSynthesizedCharacters
+Scripts	TMP.TryAddGlyph
+Scripts	TMP.TryAddCharacter
+Scripts	TMP.TryAddCharacters
+Scripts	TMP.UpdateLigatureSubstitutionRecords
+Scripts	TMP.UpdateGlyphAdjustmentRecords
+Scripts	TMP.UpdateDiacriticalAdjustmentRecords
+Scripts	TMP.ClearFontAssetData
+Scripts	TMP.UpdateFontAssetData
+PlayerLoop	suspendPointHook.Invoke
+Scripts	TMP.GenerateText
+Scripts	TMP.SetArraySizes
+Scripts	TMP GenerateText - Phase I
+Scripts	TMP Parse Markup Text
+Scripts	TMP Lookup Character & Glyph Data
+Scripts	TMP Handle GPOS Features
+Scripts	TMP Calculate Vertices Position
+Scripts	TMP Compute Text Metrics
+Scripts	TMP Handle Visible Character
+Scripts	TMP Handle White Space & Control Character
+Scripts	TMP Handle Horizontal Line Breaking
+Scripts	TMP Handle Vertical Line Breaking
+Scripts	TMP Save Glyph Vertex Data
+Scripts	TMP Compute Character Advance
+Scripts	TMP Handle Carriage Return
+Scripts	TMP Handle Line Termination
+Scripts	TMP Save Page Info
+Scripts	TMP Save Text Extent
+Scripts	TMP Save Processing States
+Scripts	TMP GenerateText - Phase II
+Scripts	TMP GenerateText - Phase III
+Scripts	TMP Parse Text
+Scripts	TMP.InsertNewLine
+PlayerLoop	didUnloadScene.Invoke
+PlayerLoop	beforeRemoveScene.Invoke
+PlayerLoop	didDestroyWorld.Invoke
+PlayerLoop	sceneLoadedBeforeAwake.Invoke
+PlayerLoop	gameObjectChangedScene.Invoke
+PlayerLoop	playerSessionStateChanged.Invoke
+PlayerLoop	webRequestStart.Invoke
+Scripts	HIDParseDescriptorFallback
+Scripts	TMP.RegisterTextObjectForUpdate
+Scripts	TMP.RegisterTextElementForGraphicRebuild
+Scripts	TMP.RegisterTextElementForCullingUpdate
+Scripts	TMP.UnregisterTextObjectForUpdate
+Scripts	TMP.UnregisterTextElementForGraphicRebuild
+PlayerLoop	sceneLoadedAfterAwake.Invoke
+PlayerLoop	cleanupAfterLoad.Invoke
+PlayerLoop	TextRendering.FlushTextMeshGenerator
+PlayerLoop	ParticleSystem.CleanupAfterLoad
+PlayerLoop	resetRandomAfterSceneLoad.Invoke
+PlayerLoop	sceneLoadStop.Invoke
+PlayerLoop	webRequestStop.Invoke
+PlayerLoop	playerLoadFirstSceneFinish.Invoke
+VSync	TimeUpdate.WaitForLastPresentationAndUpdateTime
+PlayerLoop	Initialization.UpdateCameraMotionVectors
+PlayerLoop	Initialization.DirectorSampleTime
+PlayerLoop	Initialization.AsyncUploadTimeSlicedUpdate
+PlayerLoop	Initialization.XREarlyUpdate
+PlayerLoop	EarlyUpdate.PollPlayerConnection
+PlayerLoop	EarlyUpdate.GpuTimestamp
+PlayerLoop	EarlyUpdate.AnalyticsCoreStatsUpdate
+PlayerLoop	EarlyUpdate.InsightsUpdate
+PlayerLoop	EarlyUpdate.UnityWebRequestUpdate
+PlayerLoop	EarlyUpdate.ExecuteMainThreadJobs
+PlayerLoop	EarlyUpdate.ClearLines
+PlayerLoop	EarlyUpdate.PresentBeforeUpdate
+PlayerLoop	EarlyUpdate.ResetFrameStatsAfterPresent
+PlayerLoop	EarlyUpdate.UpdateAsyncInstantiate
+PlayerLoop	EarlyUpdate.UpdateAsyncReadbackManager
+PlayerLoop	EarlyUpdate.UpdateStreamingManager
+PlayerLoop	EarlyUpdate.UpdateTextureStreamingManager
+PlayerLoop	EarlyUpdate.UpdatePreloading
+PlayerLoop	EarlyUpdate.UpdateContentLoading
+PlayerLoop	EarlyUpdate.RendererNotifyInvisible
+PlayerLoop	EarlyUpdate.PlayerCleanupCachedData
+PlayerLoop	CleanUp.TextRenderingGarbageCollect
+PlayerLoop	EarlyUpdate.UpdateCanvasRectTransform
+PlayerLoop	EarlyUpdate.XRUpdate
+PlayerLoop	EarlyUpdate.UpdateInputManager
+PlayerLoop	EarlyUpdate.ScriptRunDelayedStartupFrame

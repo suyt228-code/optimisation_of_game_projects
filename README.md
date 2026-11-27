@@ -10,6 +10,22 @@
 | 4 | [fourth_lab.txt](fourth_lab.txt) | [Lab4_Pathfinding](Lab4_Pathfinding) | [ЛР4_Оптимизация_алгоритмов.docx](reports/ЛР4_Оптимизация_алгоритмов.docx) |
 | 5 | [fifth_lab.txt](fifth_lab.txt) | [Lab5_Memory](Lab5_Memory) | [ЛР5_Оптимизация_памяти_и_ресурсов.docx](reports/ЛР5_Оптимизация_памяти_и_ресурсов.docx) |
 
+## Курсовая работа — оптимизация игры «Морской бой» (трек А)
+
+Задание: [coursework.pptx](coursework.pptx). Проект — [Coursework_Battleship](Coursework_Battleship) (Unity 6000.4.6f1, URP 2D).
+
+| Материал | Где |
+|---|---|
+| Проект «до» / «после» | теги `coursework-before` / `coursework-after` (исходник — `coursework-original`) |
+| Пояснительная записка | [Курсовая_работа_Оптимизация_Battleship.docx](Coursework_Battleship/Report/Курсовая_работа_Оптимизация_Battleship.docx) |
+| Презентация | [Презентация_Оптимизация_Battleship.pptx](Coursework_Battleship/Report/Презентация_Оптимизация_Battleship.pptx) |
+| Данные профилирования | [Coursework_Battleship/Benchmarks](Coursework_Battleship/Benchmarks): прогоны, средние, `comparison_*.csv`, снимки Memory Profiler |
+| Сборки Windows x64 | [Coursework_Battleship/BuildArchives](Coursework_Battleship/BuildArchives) |
+
+Итог (релизная сборка, среднее 3 прогонов): размер сборки −32 %, запуск до первого кадра −67 %, память текстур −85 %,
+пиковая память процесса −21 %, время скриптов на игровых экранах −48…−62 %. Также исправлена ошибка, из-за которой
+нельзя было расставить корабли (прозрачные цвета клеток в префабе).
+
 ## Структура проекта Unity
 
 - `Assets/Scripts` — код работы (игровая логика, бенчмарк).
