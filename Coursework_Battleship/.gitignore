@@ -28,3 +28,7 @@ TicTacToe/
 *.VC.db
 
 sysinfo.txt
+# coursework: builds and raw benchmark/profiler output (large; summaries are kept in Benchmarks/*/*.csv)
+Builds/
+*.player.log
+*_frames.csv
