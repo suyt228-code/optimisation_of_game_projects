@@ -37,7 +37,8 @@ public static class CourseworkBuild
             scenes = scenes,
             locationPathName = Path.Combine(dir, "Battleship.exe"),
             target = BuildTarget.StandaloneWindows64,
-            options = dev ? BuildOptions.Development : BuildOptions.None
+            // Optimisation (coursework, build): LZ4HC-compressed player data (smaller build, fast LZ4 decompression).
+            options = (dev ? BuildOptions.Development : BuildOptions.None) | BuildOptions.CompressWithLz4HC
         };
         var sw = System.Diagnostics.Stopwatch.StartNew();
         BuildReport report = BuildPipeline.BuildPlayer(opts);

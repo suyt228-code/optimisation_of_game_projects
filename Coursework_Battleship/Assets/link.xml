@@ -1,0 +1,9 @@
+<!-- Coursework (build optimisation): Managed Stripping Level = High removes unused code.
+     These assemblies are kept intact because they are used through reflection:
+     - Assembly-CSharp: Newtonsoft.Json / JsonUtility DTOs (TurnMessage, HitResultMessage, AuthData...)
+       and the benchmark harness (reads private fields of BotGameUIController / TutorialController);
+     - Newtonsoft.Json: creates contracts and converters via reflection at run time. -->
+<linker>
+  <assembly fullname="Assembly-CSharp" preserve="all" />
+  <assembly fullname="Newtonsoft.Json" preserve="all" />
+</linker>
