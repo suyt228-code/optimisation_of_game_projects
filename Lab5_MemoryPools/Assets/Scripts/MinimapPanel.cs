@@ -15,6 +15,8 @@ public static class GameHub
 /// </summary>
 public class MinimapPanel : MonoBehaviour
 {
+    static long nextPortraitId;
+
     public bool fixedVersion;
     public string levelId;
     RenderTexture minimap; Mesh deformed; Texture2D portrait; Action saveHandler;
@@ -31,7 +33,7 @@ public class MinimapPanel : MonoBehaviour
         var v = deformed.vertices; for (int i = 0; i < v.Length; i++) v[i] *= 1.01f; deformed.vertices = v;
         // 3) generated portrait texture cached in a static dictionary
         portrait = new Texture2D(256, 256, TextureFormat.RGBA32, false);
-        if (!fixedVersion) GameHub.PortraitCache[levelId + "_" + GetInstanceID()] = portrait;
+        if (!fixedVersion) GameHub.PortraitCache[levelId + "_" + ++nextPortraitId] = portrait;
         // 4) subscription through a static callback list (closure keeps the panel alive)
         saveHandler = () => { if (minimap != null) minimap.name = "saved"; };
         GameHub.OnSave.Add(saveHandler);
