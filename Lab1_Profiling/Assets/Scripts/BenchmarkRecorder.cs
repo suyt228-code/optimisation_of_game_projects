@@ -19,7 +19,7 @@ public class BenchmarkRecorder : MonoBehaviour
     {
         Directory.CreateDirectory(outputDir);
         // Headless editor has no Game view, so render the camera into an offscreen target to get real render statistics
-        if (Camera.main != null) Camera.main.targetTexture = new RenderTexture(320, 180, 24);
+        if (Application.isBatchMode && Camera.main != null) Camera.main.targetTexture = new RenderTexture(320, 180, 24);
 #if UNITY_EDITOR
         Profiler.logFile = Path.Combine(outputDir, label + ".raw");
         Profiler.enableBinaryLog = true;
