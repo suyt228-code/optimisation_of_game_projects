@@ -60,7 +60,10 @@ public class BenchmarkRecorder : MonoBehaviour
         }
 #if UNITY_EDITOR
         Profiler.enabled = false;
-        UnityEditor.EditorApplication.Exit(0);
+        if (Application.isBatchMode)
+            UnityEditor.EditorApplication.Exit(0);
+        else
+            UnityEditor.EditorApplication.ExitPlaymode();
 #else
         Application.Quit();
 #endif

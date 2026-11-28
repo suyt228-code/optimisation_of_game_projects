@@ -1,10 +1,11 @@
-﻿using System.IO;
+using System.IO;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 
 public static class LabRunner
 {
+    [MenuItem("Lab Experiments/Run Benchmark")]
     public static void Run()
     {
         // generate 6 large sprite textures into Resources (2048x2048 noise -> PNG)
@@ -27,7 +28,7 @@ public static class LabRunner
 
         var scene = EditorSceneManager.NewScene(NewSceneSetup.DefaultGameObjects, NewSceneMode.Single);
         var b = new GameObject("Benchmark").AddComponent<Lab2Benchmark>();
-        b.bulletPrefab = prefab.GetComponent<Bullet>(); b.outputDir = Path.GetFullPath("Results");
+        b.bulletPrefab = prefab.GetComponent<Bullet>(); b.outputDir = "Results";
         Directory.CreateDirectory("Assets/Scenes");
         EditorSceneManager.SaveScene(scene, "Assets/Scenes/Main.unity");
         EditorApplication.EnterPlaymode();

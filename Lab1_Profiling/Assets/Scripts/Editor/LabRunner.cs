@@ -5,7 +5,9 @@ using UnityEngine;
 /// <summary>Builds the profiling scene in "bad" or "good" mode and enters Play Mode. Run with -executeMethod LabRunner.RunBad / RunGood</summary>
 public static class LabRunner
 {
+    [MenuItem("Lab Experiments/Run Unoptimized")]
     public static void RunBad() { Build("bad"); }
+    [MenuItem("Lab Experiments/Run Optimized")]
     public static void RunGood() { Build("good"); }
 
     static void Build(string mode)
@@ -55,7 +57,8 @@ public static class LabRunner
         if (good) spawnerGo.AddComponent<PooledSpawner>(); else spawnerGo.AddComponent<BadSpawner>();
 
         var rec = new GameObject("Benchmark").AddComponent<BenchmarkRecorder>();
-        rec.label = mode; rec.outputDir = System.IO.Path.GetFullPath("Results");
+        rec.label = mode; rec.outputDir = "Results";
+        System.IO.Directory.CreateDirectory("Assets/Scenes");
         EditorSceneManager.SaveScene(scene, "Assets/Scenes/Profiling_" + mode + ".unity");
         EditorApplication.EnterPlaymode();
     }

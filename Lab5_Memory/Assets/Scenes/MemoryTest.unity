@@ -245,7 +245,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42bb92b8e4b7c354ca1ddf767ab7d8e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Lab5Benchmark
-  outputDir: C:\Users\Administrator\unity_labs\Lab5_Memory\Results
+  outputDir: Results
 --- !u!4 &1481751084
 Transform:
   m_ObjectHideFlags: 0

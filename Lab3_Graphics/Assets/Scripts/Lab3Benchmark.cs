@@ -42,7 +42,10 @@ public class Lab3Benchmark : MonoBehaviour
             yield return Measure("10c_same_scene_lightmaps_removed");
             File.WriteAllText(Path.Combine(outputDir, "graphics_baked_check.csv"), csv.ToString());
 #if UNITY_EDITOR
-            UnityEditor.EditorApplication.Exit(0);
+            if (Application.isBatchMode)
+                UnityEditor.EditorApplication.Exit(0);
+            else
+                UnityEditor.EditorApplication.ExitPlaymode();
 #endif
             yield break;
         }
@@ -85,7 +88,10 @@ public class Lab3Benchmark : MonoBehaviour
         File.WriteAllText(Path.Combine(outputDir, "graphics.csv"), csv.ToString());
         Debug.Log("LAB3 DONE\n" + csv);
 #if UNITY_EDITOR
-        UnityEditor.EditorApplication.Exit(0);
+        if (Application.isBatchMode)
+            UnityEditor.EditorApplication.Exit(0);
+        else
+            UnityEditor.EditorApplication.ExitPlaymode();
 #endif
     }
 

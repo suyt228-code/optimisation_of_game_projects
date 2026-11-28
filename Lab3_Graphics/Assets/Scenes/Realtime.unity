@@ -188042,7 +188042,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: da7980ec84baa2e49981c84cb841f9f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Lab3Benchmark
-  outputDir: C:\Users\Administrator\unity_labs\Lab3_Graphics\Results
+  outputDir: Results
   warmup: 20
   frames: 120
 --- !u!4 &2120436868

@@ -87,7 +87,10 @@ public class Lab4Benchmark : MonoBehaviour
         File.WriteAllText(Path.Combine(outputDir, "agents.csv"), sb2.ToString());
         UnityEngine.Debug.Log("LAB4 DONE\n" + sb + "\n" + sb2);
 #if UNITY_EDITOR
-        UnityEditor.EditorApplication.Exit(0);
+        if (Application.isBatchMode)
+            UnityEditor.EditorApplication.Exit(0);
+        else
+            UnityEditor.EditorApplication.ExitPlaymode();
 #endif
     }
 

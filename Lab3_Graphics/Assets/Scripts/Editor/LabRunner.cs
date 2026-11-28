@@ -34,13 +34,15 @@ public static class LabRunner
         return m;
     }
 
+    [MenuItem("Lab Experiments/Run Baked Lighting Check")]
     public static void RunBakedCheck()
     {
         var scene = EditorSceneManager.OpenScene("Assets/Scenes/Baked.unity");
-        var b = new GameObject("Benchmark").AddComponent<Lab3Benchmark>(); b.outputDir = Path.GetFullPath("Results"); b.bakedOnly = true;
+        var b = new GameObject("Benchmark").AddComponent<Lab3Benchmark>(); b.outputDir = "Results"; b.bakedOnly = true;
         EditorApplication.EnterPlaymode();
     }
 
+    [MenuItem("Lab Experiments/Run Benchmark")]
     public static void Run()
     {
         Directory.CreateDirectory("Assets/Meshes"); Directory.CreateDirectory("Assets/Scenes");
@@ -116,7 +118,7 @@ public static class LabRunner
             }
             var cam = Camera.main; cam.transform.position = new Vector3(76, 6, -12); cam.transform.rotation = Quaternion.Euler(8, 0, 0);
             cam.farClipPlane = 300;
-            if (!baked) new GameObject("Benchmark").AddComponent<Lab3Benchmark>().outputDir = Path.GetFullPath("Results");
+            if (!baked) new GameObject("Benchmark").AddComponent<Lab3Benchmark>().outputDir = "Results";
 
             string path = "Assets/Scenes/" + (baked ? "Baked" : "Realtime") + ".unity";
             EditorSceneManager.SaveScene(scene, path);

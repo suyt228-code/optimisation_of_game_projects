@@ -18469,7 +18469,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c57e7a5d03f4ee847afc1a33e288f0ed, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Lab4Benchmark
-  outputDir: C:\Users\Administrator\unity_labs\Lab4_Pathfinding\Results
+  outputDir: Results
   agent: {fileID: 721934208}
 --- !u!4 &932318942
 Transform:

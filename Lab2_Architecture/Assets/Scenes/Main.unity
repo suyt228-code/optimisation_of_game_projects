@@ -337,8 +337,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7ff38a6e90ac9bd458ac3611734ca00d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Lab2Benchmark
-  bulletPrefab: {fileID: 0}
-  outputDir: C:\Users\Administrator\unity_labs\Lab2_Architecture\Results
+  bulletPrefab: {fileID: 2920228702782205955, guid: 299c23c84600d774bb8afad104c5babe, type: 3}
+  outputDir: Results
 --- !u!4 &2097923307
 Transform:
   m_ObjectHideFlags: 0

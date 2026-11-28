@@ -53,6 +53,7 @@ public static class LabRunner
         ai.SaveAndReimport();
     }
 
+    [MenuItem("Lab Experiments/Run Benchmark")]
     public static void Run()
     {
         Directory.CreateDirectory("Assets/Resources/Zones"); Directory.CreateDirectory("Assets/Resources/Compression"); Directory.CreateDirectory("Assets/Scenes");
@@ -76,7 +77,7 @@ public static class LabRunner
         PrefabUtility.SaveAsPrefabAsset(go, "Assets/Resources/Enemy.prefab"); UnityEngine.Object.DestroyImmediate(go);
 
         var scene = EditorSceneManager.NewScene(NewSceneSetup.DefaultGameObjects, NewSceneMode.Single);
-        new GameObject("Benchmark").AddComponent<Lab5Benchmark>().outputDir = Path.GetFullPath("Results");
+        new GameObject("Benchmark").AddComponent<Lab5Benchmark>().outputDir = "Results";
         EditorSceneManager.SaveScene(scene, "Assets/Scenes/MemoryTest.unity");
         EditorApplication.EnterPlaymode();
     }

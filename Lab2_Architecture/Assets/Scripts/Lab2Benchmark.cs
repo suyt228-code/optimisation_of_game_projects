@@ -1,4 +1,4 @@
-﻿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Globalization;
@@ -128,7 +128,10 @@ public class Lab2Benchmark : MonoBehaviour
         File.WriteAllText(Path.Combine(outputDir, "results.csv"), report.ToString());
         UnityEngine.Debug.Log("LAB2 DONE\n" + report);
 #if UNITY_EDITOR
-        UnityEditor.EditorApplication.Exit(0);
+        if (Application.isBatchMode)
+            UnityEditor.EditorApplication.Exit(0);
+        else
+            UnityEditor.EditorApplication.ExitPlaymode();
 #endif
     }
 }

@@ -73,5 +73,3 @@ public class GameManager : Singleton<GameManager>
     public int Score { get; private set; }
     public void AddScore(int v) { Score += v; EventBus.RaiseScore(Score); }
 }
-
-public class Bullet : MonoBehaviour { public Vector3 velocity; public int life; }

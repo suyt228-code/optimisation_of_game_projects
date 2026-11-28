@@ -6,6 +6,7 @@ using UnityEngine;
 
 public static class LabRunner
 {
+    [MenuItem("Lab Experiments/Run Benchmark")]
     public static void Run()
     {
         var scene = EditorSceneManager.NewScene(NewSceneSetup.DefaultGameObjects, NewSceneMode.Single);
@@ -34,7 +35,7 @@ public static class LabRunner
         var cam = Camera.main; cam.transform.position = new Vector3(15.5f, 40, 15.5f); cam.transform.rotation = Quaternion.Euler(90, 0, 0);
         cam.orthographic = true; cam.orthographicSize = 17;
         var b = new GameObject("Benchmark").AddComponent<Lab4Benchmark>();
-        b.agent = agent.transform; b.outputDir = Path.GetFullPath("Results");
+        b.agent = agent.transform; b.outputDir = "Results";
         Directory.CreateDirectory("Assets/Scenes");
         EditorSceneManager.SaveScene(scene, "Assets/Scenes/Maze.unity");
         EditorApplication.EnterPlaymode();
