@@ -25,7 +25,7 @@ public class FrameStatsRecorder : MonoBehaviour
     {
         Directory.CreateDirectory(resultsFolder);
         // no Game view in batch mode: render the camera into an offscreen target so render counters are real
-        if (Camera.main != null) Camera.main.targetTexture = new RenderTexture(480, 270, 24);
+        if (Application.isBatchMode && Camera.main != null) Camera.main.targetTexture = new RenderTexture(480, 270, 24);
 #if UNITY_EDITOR
         Profiler.logFile = Path.Combine(resultsFolder, variant + "_capture.raw");
         Profiler.enableBinaryLog = true;
