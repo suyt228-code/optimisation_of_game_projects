@@ -69718,7 +69718,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FrameStatsRecorder
   variant: naive
-  resultsFolder: C:\Users\Administrator\unity_labs_v2\Lab1_ProfilerStudy\Results
+  resultsFolder: Results
   warmup: 120
   frames: 400
 --- !u!4 &1380911044

@@ -6,6 +6,7 @@ using UnityEngine;
 
 public static class LabSetup
 {
+    [MenuItem("Lab Experiments/Run Benchmark")]
     public static void Run()
     {
         Directory.CreateDirectory("Assets/Resources/Audio"); Directory.CreateDirectory("Assets/Resources/Skins");
@@ -42,7 +43,7 @@ public static class LabSetup
         PrefabUtility.SaveAsPrefabAsset(go, "Assets/Resources/Enemy.prefab"); UnityEngine.Object.DestroyImmediate(go);
 
         var scene = EditorSceneManager.NewScene(NewSceneSetup.DefaultGameObjects, NewSceneMode.Single);
-        new GameObject("TowerDefenseLab").AddComponent<TowerDefenseLab>().outDir = Path.GetFullPath("Results");
+        new GameObject("TowerDefenseLab").AddComponent<TowerDefenseLab>().outDir = "Results";
         Directory.CreateDirectory("Assets/Scenes");
         EditorSceneManager.SaveScene(scene, "Assets/Scenes/TowerDefense.unity");
         EditorApplication.EnterPlaymode();

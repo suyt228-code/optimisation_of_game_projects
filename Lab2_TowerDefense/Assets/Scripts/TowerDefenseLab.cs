@@ -125,7 +125,10 @@ public class TowerDefenseLab : MonoBehaviour
         File.WriteAllText(Path.Combine(outDir, "experiments.csv"), csv.ToString());
         UnityEngine.Debug.Log("LAB2 DONE\n" + csv);
 #if UNITY_EDITOR
-        UnityEditor.EditorApplication.Exit(0);
+        if (Application.isBatchMode)
+            UnityEditor.EditorApplication.Exit(0);
+        else
+            UnityEditor.EditorApplication.ExitPlaymode();
 #endif
     }
 

@@ -44,6 +44,7 @@ public static class MemorySetup
         ai.defaultSampleSettings = s; ai.SaveAndReimport();
     }
 
+    [MenuItem("Lab Experiments/Run Benchmark")]
     public static void Run()
     {
         Directory.CreateDirectory("Assets/Resources/Chunks"); Directory.CreateDirectory("Assets/Resources/Formats"); Directory.CreateDirectory("Assets/Scenes");
@@ -68,7 +69,7 @@ public static class MemorySetup
         PrefabUtility.SaveAsPrefabAsset(go, "Assets/Resources/Projectile.prefab"); UnityEngine.Object.DestroyImmediate(go);
 
         var scene = EditorSceneManager.NewScene(NewSceneSetup.DefaultGameObjects, NewSceneMode.Single);
-        new GameObject("MemoryLab").AddComponent<MemoryLab>().outDir = Path.GetFullPath("Results");
+        new GameObject("MemoryLab").AddComponent<MemoryLab>().outDir = "Results";
         EditorSceneManager.SaveScene(scene, "Assets/Scenes/MemoryLab.unity");
         EditorApplication.EnterPlaymode();
     }

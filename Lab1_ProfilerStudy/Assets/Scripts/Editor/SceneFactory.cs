@@ -7,7 +7,9 @@ using UnityEngine.Rendering;
 /// -executeMethod SceneFactory.Naive / SceneFactory.Tuned</summary>
 public static class SceneFactory
 {
+    [MenuItem("Lab Experiments/Run Unoptimized")]
     public static void Naive() { Build(false); }
+    [MenuItem("Lab Experiments/Run Optimized")]
     public static void Tuned() { Build(true); }
 
     static void Build(bool tuned)
@@ -59,7 +61,7 @@ public static class SceneFactory
 
         var rec = new GameObject("FrameStats").AddComponent<FrameStatsRecorder>();
         rec.variant = tuned ? "tuned" : "naive";
-        rec.resultsFolder = System.IO.Path.GetFullPath("Results");
+        rec.resultsFolder = "Results";
         System.IO.Directory.CreateDirectory("Assets/Scenes");
         EditorSceneManager.SaveScene(scene, "Assets/Scenes/AsteroidField_" + rec.variant + ".unity");
         EditorApplication.EnterPlaymode();

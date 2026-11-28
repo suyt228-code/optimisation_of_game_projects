@@ -148,7 +148,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 89f675cc1ded5ef4092029286ac0e485, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StrategyMapLab
-  outDir: C:\Users\Administrator\unity_labs_v2\Lab4_WeightedPathfinding\Results
+  outDir: Results
   mapQuad: {fileID: 1009552685}
   unit: {fileID: 1922233595}
 --- !u!4 &210262020

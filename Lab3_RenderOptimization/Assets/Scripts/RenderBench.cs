@@ -74,7 +74,10 @@ public class RenderBench : MonoBehaviour
         File.WriteAllText(Path.Combine(outDir, "render_configs.csv"), csv.ToString());
         Debug.Log("LAB3 DONE\n" + csv);
 #if UNITY_EDITOR
-        UnityEditor.EditorApplication.Exit(0);
+        if (Application.isBatchMode)
+            UnityEditor.EditorApplication.Exit(0);
+        else
+            UnityEditor.EditorApplication.ExitPlaymode();
 #endif
     }
 
@@ -89,7 +92,10 @@ public class RenderBench : MonoBehaviour
         yield return Run("C2_baked_only_no_realtime");
         File.WriteAllText(Path.Combine(outDir, "render_baked.csv"), csv.ToString());
 #if UNITY_EDITOR
-        UnityEditor.EditorApplication.Exit(0);
+        if (Application.isBatchMode)
+            UnityEditor.EditorApplication.Exit(0);
+        else
+            UnityEditor.EditorApplication.ExitPlaymode();
 #endif
     }
 

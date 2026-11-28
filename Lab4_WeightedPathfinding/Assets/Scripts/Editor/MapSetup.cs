@@ -5,6 +5,7 @@ using UnityEngine;
 
 public static class MapSetup
 {
+    [MenuItem("Lab Experiments/Run Benchmark")]
     public static void Run()
     {
         var scene = EditorSceneManager.NewScene(NewSceneSetup.DefaultGameObjects, NewSceneMode.Single);
@@ -15,7 +16,7 @@ public static class MapSetup
         unit.GetComponent<Renderer>().sharedMaterial = new Material(Shader.Find("Standard")) { color = Color.black };
         var cam = Camera.main; cam.orthographic = true; cam.orthographicSize = 33; cam.transform.position = new Vector3(32, 50, 32); cam.transform.rotation = Quaternion.Euler(90, 0, 0);
         var lab = new GameObject("StrategyMapLab").AddComponent<StrategyMapLab>();
-        lab.mapQuad = quad.GetComponent<Renderer>(); lab.unit = unit.transform; lab.outDir = Path.GetFullPath("Results");
+        lab.mapQuad = quad.GetComponent<Renderer>(); lab.unit = unit.transform; lab.outDir = "Results";
         Directory.CreateDirectory("Assets/Scenes");
         EditorSceneManager.SaveScene(scene, "Assets/Scenes/StrategyMap.unity");
         EditorApplication.EnterPlaymode();

@@ -84984,7 +84984,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 59269072b05498a4db6da03ce03be70e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RenderBench
-  outDir: C:\Users\Administrator\unity_labs_v2\Lab3_RenderOptimization\Results
+  outDir: Results
   bakedCheck: 0
 --- !u!4 &704933907
 Transform:

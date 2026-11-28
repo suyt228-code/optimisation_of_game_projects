@@ -83,7 +83,10 @@ public class StrategyMapLab : MonoBehaviour
         File.WriteAllText(Path.Combine(outDir, "crowd.csv"), sb2.ToString());
         UnityEngine.Debug.Log("LAB4 DONE\n" + sb + sb2);
 #if UNITY_EDITOR
-        UnityEditor.EditorApplication.Exit(0);
+        if (Application.isBatchMode)
+            UnityEditor.EditorApplication.Exit(0);
+        else
+            UnityEditor.EditorApplication.ExitPlaymode();
 #endif
     }
 

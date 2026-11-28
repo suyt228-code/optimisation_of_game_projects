@@ -38,7 +38,9 @@ public static class CityBuilder
         return m;
     }
 
+    [MenuItem("Lab Experiments/Run Realtime Lighting")]
     public static void Realtime() { Build(false); }
+    [MenuItem("Lab Experiments/Run Baked Lighting")]
     public static void Baked() { Build(true); }
 
     static void Build(bool baked)
@@ -100,7 +102,7 @@ public static class CityBuilder
         var cam = Camera.main; cam.transform.position = new Vector3(69, 4, -10); cam.transform.rotation = Quaternion.Euler(6, 0, 0); cam.farClipPlane = 260;
 
         var bench = new GameObject("RenderBench").AddComponent<RenderBench>();
-        bench.outDir = Path.GetFullPath("Results"); bench.bakedCheck = baked;
+        bench.outDir = "Results"; bench.bakedCheck = baked;
 
         string path = "Assets/Scenes/" + (baked ? "City_Shadowmask" : "City_Realtime") + ".unity";
         EditorSceneManager.SaveScene(scene, path);

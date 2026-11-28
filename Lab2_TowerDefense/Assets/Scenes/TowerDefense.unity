@@ -246,7 +246,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TowerDefenseLab
   enemyPrefab: {fileID: 0}
-  outDir: C:\Users\Administrator\unity_labs_v2\Lab2_TowerDefense\Results
+  outDir: Results
 --- !u!4 &1522128688
 Transform:
   m_ObjectHideFlags: 0

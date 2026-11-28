@@ -84,7 +84,10 @@ public class FrameStatsRecorder : MonoBehaviour
         Debug.Log("STATS DONE " + variant + "\n" + sum);
 #if UNITY_EDITOR
         Profiler.enabled = false;
-        UnityEditor.EditorApplication.Exit(0);
+        if (Application.isBatchMode)
+            UnityEditor.EditorApplication.Exit(0);
+        else
+            UnityEditor.EditorApplication.ExitPlaymode();
 #endif
     }
 }

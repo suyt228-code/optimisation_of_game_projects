@@ -245,7 +245,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a760269a47d53f449f5747fb6b4d0bb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MemoryLab
-  outDir: C:\Users\Administrator\unity_labs_v2\Lab5_MemoryPools\Results
+  outDir: Results
 --- !u!4 &1602164742
 Transform:
   m_ObjectHideFlags: 0

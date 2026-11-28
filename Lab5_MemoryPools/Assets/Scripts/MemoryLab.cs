@@ -144,7 +144,10 @@ public class MemoryLab : MonoBehaviour
         File.WriteAllText(Path.Combine(outDir, "summary.csv"), summary.ToString());
         Debug.Log("LAB5 DONE\n" + summary);
 #if UNITY_EDITOR
-        UnityEditor.EditorApplication.Exit(0);
+        if (Application.isBatchMode)
+            UnityEditor.EditorApplication.Exit(0);
+        else
+            UnityEditor.EditorApplication.ExitPlaymode();
 #endif
     }
 
