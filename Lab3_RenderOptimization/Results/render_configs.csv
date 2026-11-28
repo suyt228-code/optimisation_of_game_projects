@@ -1,0 +1,12 @@
+config,avg_ms,median_ms,p95_ms,draw_calls,batches,setpass,triangles,shadow_casters,visible_renderers
+A1_no_LOD,391.47,383.51,456.81,0,0,7,11454382,0,466
+A2_LOD_4_levels,107.29,103.33,133.52,0,0,7,1196366,0,466
+A3_LOD_crossfade,106.16,103.96,128.32,0,0,7,1196366,0,466
+A4_LOD_GPU_instancing,109.44,106.07,138.03,0,0,7,1196366,0,466
+A5_LOD_instancing_occlusion,88.75,86.36,112.69,0,0,7,946786,0,136
+B1_sun_shadows_distance150,240.59,236.99,280.22,0,0,22,5551680,540,297
+B2_sun_shadows_distance40,170.67,166.88,206.73,0,0,26,3225952,89,297
+B3_shadows_distance40_1cascade,160.89,157.80,196.24,0,0,21,2832148,71,297
+B4_6spots_forward_pixel8,106.58,104.33,129.55,0,0,48,1184566,0,136
+B5_6spots_forward_pixel2,101.76,100.66,120.47,0,0,44,1183766,0,136
+B6_6spots_deferred,66.42,65.65,79.55,0,0,22,946864,0,136

@@ -1,0 +1,9 @@
+units,method,total_ms
+10,AStar_per_unit,4.4185
+10,FlowField_shared,31.0466
+100,AStar_per_unit,43.3167
+100,FlowField_shared,29.3350
+500,AStar_per_unit,216.5622
+500,FlowField_shared,21.8536
+2000,AStar_per_unit,871.7172
+2000,FlowField_shared,30.6354

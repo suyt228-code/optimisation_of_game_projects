@@ -1,0 +1,3 @@
+config,avg_ms,median_ms,p95_ms,draw_calls,batches,setpass,triangles,shadow_casters,visible_renderers
+C1_mixed_shadowmask_baked,134.20,132.84,158.19,0,0,47,2129270,0,136
+C2_baked_only_no_realtime,91.23,89.62,109.01,0,0,6,946786,0,136

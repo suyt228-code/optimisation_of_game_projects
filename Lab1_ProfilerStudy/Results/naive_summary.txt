@@ -1,0 +1,15 @@
+avg_frame_ms=205.904
+fps=4.857
+median_frame_ms=203.020
+p99_frame_ms=264.341
+max_frame_ms=318.274
+gc_kb_per_frame=1465.130
+gc_collections=312.000
+draw_calls=0.000
+setpass=1189.350
+ms_Instantiate=0.000
+ms_BehaviourUpdate=62.159
+ms_Destroy=0.345
+ms_GC.Collect=1.870
+ms_FixedUpdate.PhysicsFixedUpdate=37.361
+mono_used_mb=11.102
