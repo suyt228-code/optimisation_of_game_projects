@@ -8,11 +8,11 @@ using UnityEngine;
 public static class ServerConfig
 {
     // ====== ЕДИНСТВЕННОЕ МЕСТО, ГДЕ ПРОПИСЫВАЮТСЯ АДРЕСА ======
-    public const string AuthHost = "193.188.20.123";   // сервис аутентификации
+    public const string AuthHost = "89.22.231.12";   // сервис аутентификации
     public const int    AuthPort = 8000;
-    public const string GameHost = "193.188.20.123";   // игровой менеджер
+    public const string GameHost = "89.22.231.12";   // игровой менеджер
     public const int    GamePort = 8008;
-    public const string StatHost = "193.188.20.123";   // сервис статистики
+    public const string StatHost = "89.22.231.12";   // сервис статистики
     public const int    StatPort = 8009;
     public const bool   UseTls   = false;              // true -> https/wss
     // ===========================================================
